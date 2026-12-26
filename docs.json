@@ -16,7 +16,8 @@
       {
         "tab": "Storm Manager",
         "pages": [
-          "storm-manager"
+          "storm-manager",
+          "storm-admin"
         ]
       },
       {
