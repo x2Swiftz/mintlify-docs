@@ -14,6 +14,12 @@
   "navigation": {
     "tabs": [
       {
+        "tab": "Storm Manager",
+        "pages": [
+          "storm-manager"
+        ]
+      },
+      {
         "tab": "Xenon Hub",
         "groups": [
           {
@@ -181,13 +187,6 @@
             ]
           },
           "storm-presents"
-        ]
-      },
-      {
-        "tab": "Storm Logs",
-        "pages": [
-          "storm-logs",
-          "test"
         ]
       }
     ]
