@@ -1,84 +1,92 @@
 ---
-title: "วิธีใช้งานทั้งหมด"
-description: "คู่มือการใช้งานสำหรับโปรแกรมของเรา พัฒนาโดย Xenon Hub"
-icon:
-  name: "layer-group"
-  style: "regular"
-  library: "fontawesome"
+title: "คู่มือ Storm Manager"
+sidebarTitle: "เริ่มใช้งาน"
+description: "กดชื่อหัวข้อเพื่อดูวิธีทำและคลิปสอน ถ้ามีข้อความเตือน ให้เลือกอาการที่ตรงกับหน้าจอ"
+icon: "layer-group"
 ---
 
-## ⭐ วิธีใช้งานแอป Storm เบื้องต้น 
+## ตั้งค่าโปรแกรม
 
-ใครดูคลิปนี้จบแล้ว และสงสัยเรื่องอื่นๆ ลองอ่านรายละเอียดด้านล่างดูก่อน เผื่อมีเขียนบอกไว้แล้วและอาจช่วยคุณได้เวลาที่แอดมินไม่ว่างให้บริการ
+<AccordionGroup>
+  <Accordion title="เริ่มใช้ Storm Manager ครั้งแรก" icon="circle-play">
+    ดูวิธีเริ่มต้นจากคลิปนี้ ถ้าอยากดูเฉพาะวิธีเช็กของ ให้เปิดหัวข้อ Storm Logs ด้านล่าง
 
-<iframe src="https://www.youtube.com/embed/xr4-HZDG3tI" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
+    <iframe src="https://www.youtube.com/embed/xr4-HZDG3tI" title="เริ่มใช้ Storm Manager ครั้งแรก" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
 
----
+  <Accordion title="เปิดหลายจอโดยไม่ใช้ตัวรัน" icon="desktop">
+    ไปที่ `Queue` แล้วเปิด `Check Roblox Online Status`
 
-## 🤔 ทำไมเปิด 2 จอแล้ว และจอแรกมันหลุดเอง?
+    ![ตำแหน่ง Check Roblox Online Status ในแท็บ Queue](/images/checkroblox.png)
+  </Accordion>
 
-ให้ไปที่แท็บ Developer ก่อน และกดไปที่คำว่า Show Console และหากขึ้นว่า **<u>No Heartbeat</u>** เป็นเพราะว่าคุณไม่เปิดตัวรัน หรือตัวรันคุณไม่รันสคริปต์ Storm นะครับ ไม่ได้เป็นปัญหาที่โปรแกรม Storm Manager ของเรา หากคุณไม่มีตัวรันและต้องการเปิดหลายจอจริงๆให้อ่านรายละเอียดด้านล่าง
+  <Accordion title="เปิดหลายเกมหรือหลายเซิร์ฟเวอร์ VIP" icon="server">
+    วิดีโอนี้แสดงวิธีตั้งค่าเซิร์ฟเวอร์ VIP หลายเซิร์ฟเวอร์และการเปิดหลายเกมใน Storm Manager
 
-![Developer](/images/developer.png "Developer")
+    <iframe src="https://www.youtube.com/embed/BqUyOFNYzW8" title="ตั้งค่าหลายเซิร์ฟเวอร์ VIP และเปิดหลายเกม" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" loading="lazy" allowFullScreen />
+  </Accordion>
 
-![Noheart](/images/noheart.png "Noheart")
+  <Accordion title="ใช้ Spellex กับ Storm Manager" icon="puzzle-piece">
+    ตั้งค่าตามวิดีโอ แล้วไปที่แท็บ `Account` เปลี่ยนตัวเลือกจาก `Window` เป็น `Spellex` ตามภาพ
 
-## ✅ วิธีการเปิดหลายจอโดยไม่ผ่านตัวรัน Roblox
+    <iframe src="https://www.youtube.com/embed/K-nK1tGpfd4" title="วิธีใช้ Spellex ร่วมกับ Storm Manager" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" loading="lazy" allowFullScreen />
 
-ให้ไปที่แท็บ `Queue` แล้วไปเปิดใช้งาน `Check Roblox Online Status` ได้เลย!
+    ![ตัวเลือก Spellex ในแท็บ Account](/images/spellexag.png)
+  </Accordion>
 
-![Checkroblox](/images/checkroblox.png "Checkroblox")
+  <Accordion title="เช็กของบนเว็บไซต์ Storm Logs" icon="chart-line">
+    คลิปนี้เริ่มที่นาที **11:15** ตรงส่วนที่สอนดู Storm Logs
 
-## 🤔 แล้วถ้ามันปิด Roblox เข้าใหม่เรื่อยๆ ด้วยสาเหตุอื่นๆละ?
+    <iframe src="https://www.youtube.com/embed/xr4-HZDG3tI?start=675" title="ดู Storm Logs บนเว็บไซต์" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
+</AccordionGroup>
 
-บางคนใช้สคริปต์ค่ายอื่น หรือสคริปต์ไหนก็ตาม ให้ดู Console ดีๆ อย่างในภาพด้านล่าง ที่ Storm มันปิด Roblox คุณก็เพราะ คุณรันสคริปต์แล้วมันโดนเตะเพราะสคริปต์นั้นไม่ซัพพอร์ตกับเกมนั้นๆ
+## แก้ปัญหาที่พบบ่อย
 
-<Warning>
-  แต่ละสคริปต์มันเขียนไม่เหมือนกัน เพราะงั้นให้ดูวงเล็บ () เอาว่ามันเขียนว่าอะไร และให้ไปถามปัญหากับค่ายนั้นๆเอาได้เลยครับ
-</Warning>
+<AccordionGroup>
+  <Accordion title="เปิดจอที่สองแล้วจอแรกหลุด (No Heartbeat)" icon="heart-pulse">
+    ไปที่ `Developer` แล้วกด `Show Console` เพื่อตรวจสอบข้อความที่แสดง
 
-![Screenshot 2026 12 28 041501](/images/Screenshot-2026-12-28-041501.png "Screenshot 2026 12 28 041501")
+    ![ปุ่ม Show Console ในแท็บ Developer](/images/developer.png)
 
----
+    หากพบ **No Heartbeat** ให้ตรวจสอบว่าเปิดตัวรันอยู่และสคริปต์ Storm ทำงานอยู่หรือไม่
 
-## 💻 เปิด Roblox มากกว่า 8 จอแล้วมันไม่ยอมเปิดต่อให้
+    ![ตัวอย่างข้อความ No Heartbeat ใน Console](/images/noheart.png)
 
-ให้ไปที่แท็บ `Queue` แล้วไปปรับ `Max Account at Once` เป็นจำนวนที่คุณต้องการ เช่น 40 = 40 จอ
+    หากไม่ได้ใช้ตัวรัน ให้ดูหัวข้อ **เปิดหลายจอโดยไม่ใช้ตัวรัน** ด้านบน
+  </Accordion>
 
-![8](/images/8.png "8")
+  <Accordion title="Roblox ปิดแล้วเปิดใหม่ซ้ำ ๆ" icon="rotate">
+    เปิด `Developer` → `Show Console` แล้วอ่านข้อความในวงเล็บเพื่อหาสาเหตุ ในตัวอย่างนี้ผู้เล่นถูกนำออกจากเกมเพราะสคริปต์ไม่รองรับเกมที่เปิดอยู่
 
----
+    ![ตัวอย่างสาเหตุที่ Roblox ปิดใน Console](/images/Screenshot-2026-12-28-041501.png)
 
-## 🔴 วิธีใช้ตัวรัน Spellex คู่กับแอป Storm
+    <Warning>
+      ข้อความอาจต่างกันตามสคริปต์ที่ใช้ หากพบปัญหาจากสคริปต์ของผู้พัฒนารายอื่น ให้แจ้งข้อความในวงเล็บกับผู้พัฒนาสคริปต์นั้น
+    </Warning>
+  </Accordion>
 
-หากทำตามคลิปวิดิโอด้านล่างแล้ว ให้ปรับในแท็บ Account ตรงที่ชี้ไว้ ให้เปลี่ยนจาก Window เป็น Spellex 
+  <Accordion title="เปิดได้แค่ 8 จอ" icon="window-restore">
+    ไปที่ `Queue` แล้วตั้งค่า `Max Account at Once` ตามจำนวนบัญชีที่ต้องการเปิดพร้อมกัน เช่น ตั้งเป็น `40` สำหรับ 40 จอ
 
-![Spellexag](/images/spellexag.png "Spellexag")
+    ![ตำแหน่ง Max Account at Once ในแท็บ Queue](/images/8.png)
+  </Accordion>
 
-<iframe src="https://www.youtube.com/embed/K-nK1tGpfd4" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
+  <Accordion title="ใน Console ขึ้น Spellex Worker is not installed" icon="terminal">
+    ![Couldn't start Roblox: Spellex worker is not installed.](/images/spellex-worker-console.png)
 
----
+    ถ้า Spellex เพิ่งอัปเดตแล้วคุณยังไม่ได้เปิดแอป ให้เปิด **Spellex** โดยตรงอีกครั้ง เปิดแค่ Storm อย่างเดียวจะไม่ช่วย
 
-## 🎱  วิธีตั้งค่าหลายเซิฟวี/เปิดหลายเกมใน Storm
+    พอ Spellex เปิดเสร็จแล้ว กลับไปที่ **Storm** แล้วลองเข้าเกมอีกครั้ง
+  </Accordion>
 
-ให้ทำตามคลิปวิดิโอด้านล่างนี้ได้เลย
+  <Accordion title="ขึ้น Facial Lock หรือ CAPTCHA V2" icon="lock">
+    หากสถานะบัญชีคุณติด Facial Lock (ติดสแกนหน้า) หรือติด Catpcha V2 นั่นเป็นที่ของ Roblox นะครับ มันทำกันพวกบอทไก่ตันไว้อยู่แล้ว ไม่ใช่เป็นที่โปรแกรม Storm ของเรา และหากคุณใช้ตัวแก้แคปช่าของ Storm เราหรือของค่ายอื่นๆแล้ว มันไม่ได้การันตีว่า แก้ Catpcha บัญชีนี้แล้วมันจะหายถาวรนะครับ แล้วแต่ดวง บางวันเป็นบางวันไม่เป็น มันต้องแก้ตลอดอยู่แล้วถ้าคุณเปิดไก่ตันไปเรื่อยๆจะเข้าใจเอง
 
-<iframe src="https://www.youtube.com/embed/BqUyOFNYzW8" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
+    ![ตัวอย่างสถานะบัญชีที่รอการยืนยัน](/images/image-7.png)
+  </Accordion>
+</AccordionGroup>
 
----
-
-## 🌐 วิธีใช้งาน Storm Logs บนเว็ปไซต์
-
-ให้ดูคลิปด้านล่างนี้ช่วง 11:15 เป็นต้นไปได้เลย
-
-<iframe src="https://www.youtube.com/embed/xr4-HZDG3tI" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
-
----
-
-## ⚠️ ทำไมบัญชีของคุณติดสถานะแปลกๆ?
-
-หากสถานะบัญชีคุณติด Facial Lock (ติดสแกนหน้า) หรือติด Catpcha V2 นั่นเป็นที่ของ Roblox นะครับ มันทำกันพวกบอทไก่ตันไว้อยู่แล้ว ไม่ใช่เป็นที่โปรแกรม Storm ของเรา และหากคุณใช้ตัวแก้แคปช่าของ Storm เราหรือของค่ายอื่นๆแล้ว มันไม่ได้การันตีว่า แก้ Catpcha บัญชีนี้แล้วมันจะหายถาวรนะครับ แล้วแต่ดวง บางวันเป็นบางวันไม่เป็น มันต้องแก้ตลอดอยู่แล้วถ้าคุณเปิดไก่ตันไปเรื่อยๆจะเข้าใจเอง
-
-![Image 7](/images/image-7.png "Image 7")
-
----
+<Card title="ยังแก้ไม่ได้ใช่ไหม" icon="headset" horizontal href="/storm-admin">
+  ดูวิธีถ่ายภาพ Console และเปิด Ticket หาแอดมิน
+</Card>

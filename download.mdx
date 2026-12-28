@@ -1,74 +1,38 @@
 ---
-title: "วิธี Download ตัวรัน"
-icon:
-  name: "down-from-line"
-  style: "regular"
-  library: "fontawesome"
-description: "ไกด์: แนะนำตัวรันบนคอม โหลดฟรีแค่ต้องเก็ทคีย์ (Xenon ไม่ได้เป็นคนทำตัวรันนี้นะครับ หากมีคำถามใดๆ เข้าดิสคอร์ดตัวรัน Real ไปสอบถามเอาได้เลย)"
+title: "ตรวจเครื่องก่อนดาวน์โหลด"
+sidebarTitle: "เตรียมเครื่อง"
+description: "เช็กส่วนประกอบของ Windows และดูวิธีรับมือเมื่อระบบเตือนว่าไฟล์มีความเสี่ยง"
+icon: "download"
 ---
-
-## ก่อนเริ่มต้น
-
-ตรวจสอบให้แน่ใจว่า Windows ของคุณมีส่วนประกอบที่จำเป็นสำหรับการใช้งานตัวรัน Real 
-
-- [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
-- [.NET Runtime](https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/8.0.31/windowsdesktop-runtime-8.0.31-win-x64.exe)
-- [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2)
-
-<Check>
-  ลิ้งโหลด Visual C++ ทั้งหมด >> [คลิ๊กที่นี่เลย](https://sg1-dl.techpowerup.com/files/9Xg7mnXuPM9yJVnayODW2g/1790677637/Visual-C-Runtimes-All-in-One-Jun-2026.zip) \<\<
-</Check>
-
-## เตรียม Windows
-
-ตรวจสอบการตั้งค่าความปลอดภัยของ Windows ก่อนเริ่มติดตั้ง หาก Windows Security บล็อกตัวติดตั้ง ให้ดำเนินการตามคำแนะนำที่แสดงบนหน้าจอ
-
-<img
-  src="/images/turn-off-real-time-protection.webp"
-  alt="Turn Off Real Time Protection"
-  title="Turn Off Real Time Protection"
-  style={{ width:"76%" }}
-/>
-
-<img
-  src="/images/turn-off-smart-app-control.webp"
-  alt="Turn Off Smart App Control"
-  title="Turn Off Smart App Control"
-  style={{ width:"76%" }}
-/>
-
-## เริ่มดาวน์โหลดและติดตั้ง
-
-\>> [คลิ๊กที่นี่เพื่อดาวน์โหลด](http://cartier.gg/RealSetup.exe) \<\<
 
 <Warning>
-  หากโหลดไม่ได้ ให้ไปที่เว็ปไซต์ของมันเลย [https://projectreal.gg/](https://projectreal.gg/)
+  ถ้า Windows หรือเบราว์เซอร์เตือนว่าไฟล์อาจเป็นอันตราย ให้หยุดดาวน์โหลดก่อน และเปิดระบบป้องกันไว้
 </Warning>
 
-![Screenshot 2026 09 29 052537](/images/Screenshot-2026-09-29-052537.png "Screenshot 2026 09 29 052537")
+## โปรแกรมแจ้งว่าขาดอะไร
 
-## หากโหลดไม่สำเร็จ
+ดูชื่อที่ขึ้นบนหน้าจอ แล้วเลือกเฉพาะรายการที่ตรงกันจาก Microsoft
 
-ให้กลับไปอ่านขั้นตอนแรกและกด Crtl + J ในบราวเซอร์คุณ จากนั้นกด 3 จุดและคลิ๊ก Download Dangerous
+| ชื่อที่เห็น | แหล่งดาวน์โหลด |
+| --- | --- |
+| Visual C++ Redistributable | [Visual C++ จาก Microsoft](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) |
+| .NET Desktop Runtime | [.NET 8 สำหรับ Windows](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) |
+| WebView2 Runtime | [Microsoft Edge WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2) |
 
-![Screenshot 2026 09 29 052935](/images/Screenshot-2026-09-29-052935.png "Screenshot 2026 09 29 052935")
+## ถ้าดาวน์โหลด Real ไม่ได้
 
-## เปิดตัวติดตั้งที่โหลดมา
+<AccordionGroup>
+  <Accordion title="เบราว์เซอร์บล็อกไฟล์" icon="shield-halved">
+    กด `Ctrl + J` เพื่อดูเหตุผลที่ไฟล์ถูกบล็อก ถ้าไฟล์มาจากลิงก์ที่ไม่รู้จักหรือระบบแจ้งเตือน ให้หยุดไว้ก่อน
 
-เปิด RealSetup.exe ถ้า Windows แสดงคำเตือนตอนเปิดไฟล์ setup ให้เลือก Run anyway เฉพาะไฟล์ RealSetup.exe แค่นี้ก็ติดตั้งเสร็จเรียบร้อยแล้ว
+    [อ่านคำแนะนำจาก Microsoft](https://support.microsoft.com/en-us/windows/security/protect-your-pc-from-potentially-unwanted-applications)
+  </Accordion>
 
-<img
-  src="/images/run-anyway.webp"
-  alt="Run Anyway"
-  title="Run Anyway"
-  style={{ width:"60%" }}
-/>
+  <Accordion title="เปิดตัวติดตั้งไม่ได้" icon="file">
+    จดชื่อไฟล์ รุ่น Windows และข้อความที่ขึ้น ส่งเฉพาะภาพข้อความเตือนให้ผู้ดูแลเครื่องตรวจสอบ
+  </Accordion>
+</AccordionGroup>
 
-<img
-  src="/images/'.webp"
-  alt="'"
-  title="'"
-  style={{ width:"62%" }}
-/>
-
----
+<Warning>
+  Roblox อาจปิดบัญชีที่ใช้โปรแกรมช่วยเล่นได้ อ่าน[กติกาของ Roblox](https://en.help.roblox.com/hc/en-us/articles/203312450-Cheating-and-Exploiting) ก่อนตัดสินใจใช้
+</Warning>

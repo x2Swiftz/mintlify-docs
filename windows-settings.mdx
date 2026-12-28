@@ -1,56 +1,48 @@
 ---
-title: "Windows Setings"
+title: "จัดหน้าต่าง Roblox ให้พอดีจอ"
+sidebarTitle: "จัดหน้าต่าง"
+description: "อยากเห็นหลายจอพร้อมกัน ให้เปิดการจัดหน้าต่างก่อนกด Start"
 icon: "window-restore"
-description: "รวมคำอธิบายแต่ละฟังก์ชั่นของแท็บ Window ในโปรแกรม Storm Launcher"
 ---
 
-## ❔ ฟังชั่นนี้เอาไว้ทำอะไร?
+<Steps>
+  <Step title="ให้โปรแกรมปรับขนาดได้">
+    เปิด **Unlock Size** เพื่อปลดล็อกขนาดหน้าต่าง
+  </Step>
+  <Step title="จัดแถวและปรับขนาด">
+    เปิด **Auto Arrange Window** และ **Auto Resize** เพื่อให้แต่ละจอเข้าที่เอง
+  </Step>
+  <Step title="เลือกรูปแบบตาราง">
+    ที่ **Size Grid** เลือกจำนวนช่องที่พอดีกับจอ แล้วกด **Start**
 
-เอาไว้สำหรับคนต้องการดูเรียงหลายจอ และที่สำคัญมันช่วยลดการทำงานของ CPU ด้วย เพราะปรับขนาด Size จอ Roblox ลดลง วิธีการใช้งานง่ายๆ ตามด้านล่างนี้เลย
+    <Accordion title="ดูวิธีเลือก Size Grid" icon="circle-play">
+      <iframe src="https://www.youtube.com/embed/xGZdnFUZdcI" title="ดูวิธีเลือก Size Grid" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+    </Accordion>
+  </Step>
+</Steps>
 
-<Frame>
-  ![Screenshot 2026 05 21 231625](/images/Screenshot-2026-05-21-231625.png)
-</Frame>
+<AccordionGroup>
+  <Accordion title="ดูตัวอย่างตอนเรียงหน้าต่าง" icon="image">
+    ![ตัวอย่างการจัดหน้าต่างแบบตาราง](/images/Screenshot-2026-05-21-231625.png)
 
-<Frame>
-  ![Screenshot 2026 05 23 223143](/images/Screenshot-2026-05-23-223143.png)
-</Frame>
+    ![หน้าต่างเกมหลังปรับขนาด](/images/Screenshot-2026-05-23-223143.png)
+  </Accordion>
 
-## 🤔 ฟีเจอร์นี้เหมาะกับใคร?
+  <Accordion title="คอมตัวอย่างใช้สเปกอะไร" icon="microchip">
+    Xeon 2686 v4 ความเร็ว 2.40 GHz, RAM 128 GB, RTX 3060 และ SSD M.2 ขนาด 1 TB นี่คือเครื่องที่ใช้ทดสอบ สเปกที่ต้องใช้จริงขึ้นอยู่กับจำนวนจอ
 
-เหมาะกับคนใช้ตัวรัน Volt เพราะถ้าพับจอไว้มันชอบหลุด เราเลยทำฟังชั่นตัวนี้ออกมาให้ แต่ข้อเสียคือการทำงานของ CPU จะมากขึ้นเล็กน้อย ขึ้นอยู่กับสเปคคอมของคุณ ในภาพสเปคคอมคือ
+    ![ข้อมูลเครื่องที่ใช้ทดสอบ](/images/Screenshot-2026-05-23-222417.png)
+  </Accordion>
 
-- Xeon 2686 v4 @ 2.40 Ghz
-- RAM 128 GB
-- RTX 3060
-- SSD M.2 1TB
+  <Accordion title="เปิดแล้วหน้าต่างยังไม่เรียง" icon="wrench">
+    บันทึกงานในเกมก่อน เพราะ **Close all process** จะปิดทุกจอ
 
-<img
-  src="/images/Screenshot-2026-05-23-222417.png"
-  alt="Screenshot 2026 05 23 222417"
-  title="Screenshot 2026 05 23 222417"
-  className="mx-auto"
-  style={{ width:"54%" }}
-/>
+    1. ปิดหน้าต่าง Roblox แล้วกด **Stop**
+    2. เปิด Storm Launcher ใหม่ ตรวจสามตัวเลือกด้านบนก่อนกด **Start**
+    3. ถ้ายังมีปัญหา ให้ตรวจ [.NET Framework จาก Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
+  </Accordion>
+</AccordionGroup>
 
-## ✅ เริ่มต้นใช้งานให้เปิด
-
-- 🔓 Unlock Size (ปลดล็อคขนาดจอ)
-- ⤵️ Auto Arrange Window
-- 🔁 Auto Resize (ปรับขนาดจอให้อัตโนมัติ)
-
-### ⭕ Size Grid
-
-มันเป็นเรียงจอ ว่าต้องการแบบไหน ลองดูตัวอย่างในคลิปด้านล่างนี้ได้เลย
-
-<iframe src="https://www.youtube.com/embed/xGZdnFUZdcI" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
-
----
-
-## ⚠️ หากใช้งานไม่ได้แก้ยังไง?
-
-ให้ทำการติดตั้ง [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net481-web-installer) \<\< [คลิ๊กที่นี่เลย](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net481-web-installer)
-
-<Warning>
-  บางเครื่องจะไม่สามารถใช้งานได้ แต่เบื้องต้นให้ทำการปิด Roblox ก่อน กดปุ่ม Close all process ได้เลย ทีนี้กด Stop และทำการรีสตาร์ทโปรแกรม Storm อีกครั้ง ทีนี้ลองเปิดฟังชั่นให้ครบก่อน ก่อนกด Start นะครับ
-</Warning>
+<Tip>
+  ถ้าเครื่องเริ่มหน่วง ให้ลดจำนวนจอใน [Queue](/queue-settings) แล้วค่อยปรับ [FPS และ RAM](/performance-settings)
+</Tip>

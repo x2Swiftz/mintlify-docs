@@ -1,45 +1,42 @@
 ---
-title: "Game Settings"
-icon: "gamepad-modern"
-description: "รวมคำอธิบายแต่ละฟังก์ชั่นของแท็บ Game ในโปรแกรม Storm Launcher"
+title: "เลือกเกมและเซิร์ฟเวอร์"
+sidebarTitle: "เกมและเซิร์ฟเวอร์"
+description: "ในแท็บ Game ให้ใส่เลขเกมก่อน แล้วเลือกว่าจะเข้าเซิร์ฟเวอร์ไหน"
+icon: "gamepad"
 ---
 
-### 📍 Place ID
+## หา Place ID จากลิงก์เกม
 
-ให้ใส่เลขของแมพนั้นๆลงไป เช่น [https://roblox.com/games/13379208636/Test](https://roblox.com/games/13379208636/Test)
+สมมติว่าลิงก์เกมเป็นแบบนี้
 
-<Check>
-  ตัวอย่าง: [13379208636](https://roblox.com/games/13379208636/Test)
-</Check>
+```text
+https://roblox.com/games/13379208636/Test
+```
 
-<img
-  src="/images/Screenshot-2026-05-19-014208.png"
-  alt="Screenshot 2026 05 19 014208"
-  title="Screenshot 2026 05 19 014208"
-  className="mx-auto"
-  style={{ width:"80%" }}
-/>
+คัดลอกเฉพาะเลข **13379208636** ที่อยู่หลัง `/games/` ไปใส่ในช่อง **Place ID**
 
----
+<Accordion title="ดูช่อง Place ID" icon="image">
+  ![ดูช่อง Place ID](/images/Screenshot-2026-05-19-014208.png)
+</Accordion>
 
-#### 🔗 Private Sercer URL
+## อยากเข้าเซิร์ฟเวอร์แบบไหน
 
-สำหรับคนที่ต้องการให้ไอดีที่เปิดอยู่เข้าเซิฟ Private ของคุณ เพียงแค่กรอกลิ้งลงไปได้เลย
+<AccordionGroup>
+  <Accordion title="มีลิงก์ห้องส่วนตัวอยู่แล้ว" icon="link">
+    วางลิงก์ของห้องที่คุณมีสิทธิ์เข้าใน **Private Server URL**
 
-<Frame>
-  ![Screenshot 2026 06 07 090611](/images/Screenshot-2026-06-07-090611.png)
-</Frame>
+    ![ช่อง Private Server URL](/images/Screenshot-2026-06-07-090611.png)
+  </Accordion>
 
-#### ✅ Auto Create Private Server
+  <Accordion title="อยากสร้างห้องส่วนตัว" icon="plus">
+    **Auto Create Private Server** ใช้ได้กับเกมที่อนุญาตให้สร้างห้องส่วนตัวฟรีเท่านั้น
+  </Accordion>
 
-ออโต้เซิฟ VIP ให้อัตโนมัติ ได้เฉพาะแมพที่สร้างได้ฟรีเท่านั้น
+  <Accordion title="อยากเข้าห้องคนน้อย" icon="users">
+    **Smart Server** มองหาเซิร์ฟเวอร์ที่มีคนเล่นน้อยและมีค่าปิงต่ำ
+  </Accordion>
+</AccordionGroup>
 
-#### 🔀 Smart Server
-
-เข้าเซิฟเวอร์ Ping น้อยและคนในเซิฟน้อย
-
----
-
-#### ❌ Auto Close
-
-ออโต้ปิดจอ Roblox อัตโนมัติตามเวลาที่ตั้งไว้
+<Tip>
+  ถ้าเกมปิดเองเมื่อเล่นไปสักพัก ให้เช็ก **Auto Close** ตัวเลือกนี้จะปิดหน้าต่างตามเวลาที่ตั้งไว้
+</Tip>

@@ -1,0 +1,75 @@
+---
+title: "Open your first game"
+sidebarTitle: "First game"
+description: "Try one window first so it’s easy to spot where things get stuck"
+icon: "circle-play"
+---
+
+<Info>
+  Still have your store key? [Activate it on Discord](/en/key-activation) first
+</Info>
+
+<Steps>
+  <Step title="Sign in">
+    If the app asks for a **Storm Key**, copy yours from the Storm dashboard into the app
+
+    <Accordion title="Where’s my key?" icon="key">
+      ![Sign-in screen](/images/Screenshot-2026-12-16-032329.png)
+
+      ![Dashboard](/images/Screenshot-2026-12-16-031929.png)
+
+      ![Copy Storm Key](/images/Screenshot-2026-12-16-031840.png)
+    </Accordion>
+  </Step>
+
+  <Step title="Pick your account">
+    Click **Add Accounts** and choose **Single** for one account. Only use accounts you own
+
+    <Accordion title="Find Add Accounts" icon="image">
+      ![Find Add Accounts](/images/Screenshot-2026-05-17-012238.png)
+    </Accordion>
+
+    <Warning>
+      Keep your password, cookies and login codes to yourself, even if someone says they’re an admin
+    </Warning>
+  </Step>
+
+  <Step title="Pick a game">
+    Open **Game** and check the **Place ID**. Using **Per-Account**? Set a game or server for that account too
+
+    [See a Place ID example](/en/game-settings)
+  </Step>
+
+  <Step title="Click Start">
+    Go to **Account** and watch for **Queue** to change to **Launching**. If it stays in the queue, check your game selection
+  </Step>
+</Steps>
+
+<AccordionGroup>
+  <Accordion title="What happens after I click Start?" icon="route">
+    ```mermaid
+    flowchart TD
+      A["Start"] --> B["Queue"]
+      B --> C["Launching"]
+      C --> D{"Game open?"}
+      D -->|Yes| E["Ready to play"]
+      D -->|No| F["Check Account status"]
+    ```
+  </Accordion>
+
+  <Accordion title="Can I use Bloxstrap or Fishstrap?" icon="desktop">
+    Storm Launcher manages its own Roblox versions and doesn’t support either app
+
+    [Check your version](/en/roblox-installation)
+  </Accordion>
+</AccordionGroup>
+
+<Columns cols={2}>
+  <Card title="What’s my status?" icon="user-clock" href="/en/account-status">
+    Look up an account label
+  </Card>
+
+  <Card title="Game closed?" icon="circle-question" href="/en/solutions">
+    Check your settings
+  </Card>
+</Columns>

@@ -1,0 +1,90 @@
+---
+title: "Storm Manager guide"
+sidebarTitle: "Start here"
+description: "Pick a topic to see the steps and screenshots, or jump straight to a video"
+icon: "layer-group"
+---
+
+## Set up Storm Manager
+
+<AccordionGroup>
+  <Accordion title="First time here?" icon="circle-play">
+    Start with this walkthrough. For the part about checking your items, open Storm Logs below
+
+    <iframe src="https://www.youtube.com/embed/xr4-HZDG3tI" title="Your first look at Storm Manager" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
+
+  <Accordion title="Open more than one window without an executor" icon="desktop">
+    Go to **Queue** and turn on **Check Roblox Online Status**
+
+    ![Where to find Check Roblox Online Status](/images/checkroblox.png)
+  </Accordion>
+
+  <Accordion title="Play different games or use several VIP servers" icon="circle-play">
+    <iframe src="https://www.youtube.com/embed/BqUyOFNYzW8" title="Play different games or use several VIP servers" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
+
+  <Accordion title="Use Spellex with Storm Manager" icon="puzzle-piece">
+    After the video, go to **Account** and switch **Window** to **Spellex**
+
+    <iframe src="https://www.youtube.com/embed/K-nK1tGpfd4" title="Spellex and Storm Manager" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+
+    ![Spellex in Account](/images/spellexag.png)
+  </Accordion>
+
+  <Accordion title="Check your items in Storm Logs" icon="chart-line">
+    This jumps to **11:15** in the walkthrough
+
+    <iframe src="https://www.youtube.com/embed/xr4-HZDG3tI?start=675" title="Check your items online" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
+</AccordionGroup>
+
+## Something went wrong?
+
+<AccordionGroup>
+  <Accordion title="The first window closes when I open another" icon="heart-pulse">
+    Go to **Developer → Show Console**
+
+    ![Show Console button](/images/developer.png)
+
+    If you see **No Heartbeat**, check if your executor and Storm script are running. If you don’t use an executor, try the second option above
+
+    ![No Heartbeat message](/images/noheart.png)
+  </Accordion>
+
+  <Accordion title="Console says Spellex Worker is not installed" icon="terminal">
+    ![Couldn't start Roblox: Spellex worker is not installed.](/images/spellex-worker-console.png)
+
+    Just updated Spellex? Open **Spellex** itself once. Restarting Storm alone won’t fix this
+
+    Once Spellex opens, go back to **Storm** and try launching Roblox again
+  </Accordion>
+
+  <Accordion title="Roblox keeps reopening" icon="rotate">
+    Open **Developer → Show Console** and read the text in brackets. In this example, the game kicked the player because the script didn’t support it
+
+    ![The reason shown in Console](/images/Screenshot-2026-12-28-041501.png)
+
+    <Info>
+      If the message comes from a third-party script, send the error text to its developer
+    </Info>
+  </Accordion>
+
+  <Accordion title="It stops at 8 windows" icon="window-restore">
+    Go to **Queue → Max Account at Once** and set how many windows you want. For example, 40 means up to 40 windows
+
+    ![Max Account at Once](/images/8.png)
+  </Accordion>
+
+  <Accordion title="I see Facial Lock or CAPTCHA V2" icon="lock">
+    Facial Lock (a face scan) and CAPTCHA V2 come from Roblox. They’re checks for bots and farming accounts, so this isn’t a bug in Storm
+
+    Even if you use Storm’s CAPTCHA service or someone else’s, there’s no guarantee the check will stay gone. Some days you’ll see it and some days you won’t. If you keep running farming accounts, expect it to pop up again
+
+    ![Account checks in Roblox](/images/image-7.png)
+  </Accordion>
+</AccordionGroup>
+
+<Card title="Still stuck?" icon="headset" href="/en/storm-admin" horizontal>
+  Grab a screenshot of Console and open a ticket
+</Card>

@@ -1,52 +1,42 @@
 ---
-title: "วิธี Reset HWID"
-icon:
-  name: "gear"
-  style: "regular"
-  library: "fontawesome"
-description: "ไกด์: อธิบายปัญหา Error Code: HWID Mismatch"
+title: "ย้ายคีย์ไปเครื่องใหม่"
+sidebarTitle: "รีเซ็ต HWID"
+description: "ถ้าเห็น HWID Mismatch หลังเปลี่ยนเครื่อง ให้ตรวจจำนวน Token ก่อนรีเซ็ต"
+icon: "laptop"
 ---
 
-## **อะไรคือ HWID**
+**HWID** คือรหัสที่โปรแกรมใช้จำเครื่องของคุณ เมื่อเปลี่ยนคอมหรือเปลี่ยนตัวรัน โปรแกรมอาจจำเครื่องเดิมไม่ได้
 
-โดยปกติแล้ว 1 สคริปต์ จะใช้ได้ 1 เครื่องครับ ถ้าหากคุณเปลี่ยนตัวรัน หรือเปลี่ยนเครื่องที่ใช้งานแล้วเอาไปรันสคริปต์ มันจะขึ้นข้อความตามด้านล่างนั่นเองครับ
-
-<img
-  src="/images/Screenshot-2026-09-20-044752.png"
-  alt="Screenshot 2026 09 20 044752"
-  title="Screenshot 2026 09 20 044752"
-  className="mx-auto"
-  style={{ width:"54%" }}
-/>
-
-### **เพื่อให้ใช้งานกับอีกเครื่องนึงได้..**
-
-ให้กดปุ่ม Reset HWID ที่บอทได้เลย
-
-![Reset HWID 1](/images/Reset-HWID-1.png "Reset HWID 1")
-
-ก่อนกด Reset HWID คุณต้องรู้ก่อนว่าถ้ากดไปแล้ว มันจะเสีย 1 Token ครับ โดยปกติแล้วคุณจะมีเริ่มต้นอยู่ที่ 0 Tokens ถ้า Token หมดมันจะไม่สามารถ Reset HWID ได้นะครับ ต้องไปกด Claim Monthly จะได้รับฟรี 1 Token ในทุกๆ 1 เดือนครับ หรือสามารถซื้อเพิ่ม โดยสามารถซื้อผ่านแอดมินได้เลย
+<Accordion title="ดูตัวอย่าง HWID Mismatch" icon="image">
+  ![ดูตัวอย่าง HWID Mismatch](/images/Screenshot-2026-09-20-044752.png)
+</Accordion>
 
 <Warning>
-  หากกดแล้วขึ้นแบบตามภาพด้านล่างนี้ แสดงว่า Tokens ของคุณหมดแล้วนะครับ
+  กด **Reset HWID** หนึ่งครั้ง ใช้ 1 Token เช็กก่อนว่าต้องการย้ายคีย์จริง ๆ
 </Warning>
 
-### **⚠️  วิธีเช็ค Tokens คุณเหลือเท่าไหร่?**
+<Steps>
+  <Step title="ตรวจจำนวน Token">
+    ไปที่หน้า **บัญชี** บน [เว็บไซต์ Xenon Hub](https://xenonhub.pro/) แล้วดูยอด Token
 
-ให้กดไปที่หน้า บัญชีในเว็ปไซต์ของเราได้เลย
+    <Accordion title="ดูยอด Token ตรงไหน" icon="image">
+      ![เมนูบัญชี](/images/account.png)
 
-<img
-  src="/images/account.png"
-  alt="Account"
-  title="Account"
-  className="mx-auto"
-  style={{ width:"77%" }}
-/>
+      ![ยอด Token ที่เหลือ](/images/tokens-1.png)
+    </Accordion>
+  </Step>
+  <Step title="ถ้าเหลือ 0 ให้รับ Token ก่อน">
+    บัญชีใหม่เริ่มที่ 0 กด **Claim Monthly** เพื่อรับฟรีเดือนละ 1 Token ถ้ารับเดือนนี้ไปแล้ว ให้รอรอบถัดไปหรือสอบถามแอดมินเรื่องการซื้อเพิ่ม
+  </Step>
+  <Step title="รีเซ็ตเมื่อพร้อมย้าย">
+    เปิดบอทใน [Discord ของ Xenon Hub](https://discord.gg/xenonhub) เลือก **Reset HWID** แล้วลองใช้คีย์กับเครื่องที่ต้องการ
 
-<img
-  src="/images/tokens-1.png"
-  alt="Tokens 1"
-  title="Tokens 1"
-  className="mx-auto"
-  style={{ width:"79%" }}
-/>
+    <Accordion title="ดูปุ่ม Reset HWID ของบอท" icon="image">
+      ![ดูปุ่ม Reset HWID ของบอท](/images/Reset-HWID-1.png)
+    </Accordion>
+  </Step>
+</Steps>
+
+<Info>
+  ถ้าใช้ Storm Launcher แล้วขึ้น **Hardware ID limit reached** ให้ดู [วิธีย้ายเครื่องของ Launcher](/solutions) เพราะใช้คนละวิธีกัน
+</Info>

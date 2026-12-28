@@ -1,0 +1,70 @@
+---
+title: "Fix Storm Launcher issues"
+sidebarTitle: "Common issues"
+description: "Choose what you see on screen"
+icon: "life-ring"
+---
+
+## Game won’t open?
+
+<AccordionGroup>
+  <Accordion title="Hardware ID limit reached" icon="laptop">
+    Your key has reached its PC limit. To move to another PC, use `/reset` in [Xenon Hub on Discord](https://discord.gg/xenonhub). To use two PCs at once, you’ll need another slot
+
+    The cooldown is 3 days. The listed fee for an early reset is ฿100, so check with support first
+
+    ![Hardware ID limit message](/images/Screenshot-2026-10-06-060118.png)
+  </Accordion>
+
+  <Accordion title="Stuck in Queue after clicking Start" icon="hourglass-half">
+    Using **Per-Account**? Set a **Game** or **Server** for that account so the app knows where to send it
+
+    ![Game and Server fields](/images/server,game-1.png)
+  </Accordion>
+
+  <Accordion title="The game closes after I click Start" icon="power-off">
+    1. Check **Auto Close** and **RAM Limit**
+    2. Check the version in **Troubleshooting** and see [how to reinstall Roblox](/en/roblox-installation) if needed
+    3. Check whether your add-ons support this version
+  </Accordion>
+
+  <Accordion title="One window closes when I open a second" icon="window-restore">
+    Check your Roblox version, especially after an update. Look under **Troubleshoot → Reinstall** if you need a fresh install
+
+    <iframe src="https://www.youtube.com/embed/bBXvVStXhHs" title="Trouble with two windows" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
+
+  <Accordion title="Play two games in separate windows" icon="circle-play">
+    <iframe src="https://www.youtube.com/embed/u18yaymeSXk" title="Play two games in separate windows" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
+</AccordionGroup>
+
+## Lost connection?
+
+<AccordionGroup>
+  <Accordion title="The game won’t reconnect" icon="rotate">
+    Check **Account** first. If you use an add-on, check that its connection file is still there and works with your version
+
+    ![Example connection file](/images/Screenshot-2026-06-07-083739.png)
+  </Accordion>
+
+  <Accordion title="Storm Launcher closes by itself" icon="memory">
+    Try one window. If that works, lower **Max Concurrent Accounts** in [Queue](/en/queue-settings) and check [FPS and RAM](/en/performance-settings)
+  </Accordion>
+
+  <Accordion title="Error Code 277" icon="wifi">
+    Check your internet first. If this only happens with Launcher, back up `config.json` and try changing just `use_presence` from `true` to `false`
+
+    ```json
+    {
+      "use_presence": false
+    }
+    ```
+
+    Keep the rest of your file as it is and press `Ctrl + S`
+  </Accordion>
+</AccordionGroup>
+
+<Card title="Still stuck?" icon="headset" href="/en/storm-admin" horizontal>
+  Send a ticket with your error message
+</Card>

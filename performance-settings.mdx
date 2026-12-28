@@ -1,21 +1,36 @@
 ---
-title: "Performance Setup"
-icon: "computer-speaker"
-description: "รวมการตั้งค่าสำหรับตัวช่วยลดการทำงานของคอมเรา"
+title: "ลดภาระของเครื่อง"
+sidebarTitle: "FPS และ RAM"
+description: "ปรับทีละค่า แล้วลองเปิดเกมจำนวนจอเท่าเดิมเพื่อเทียบผล"
+icon: "gauge-high"
 ---
 
-<ResponseField name="FPS Limiter" type="คืออะไร">
-  สามารถล็อค FPS ของ Roblox ได้ เพื่อให้การทำงานของเครื่องทำงานน้อยลง และเปิดหลายจอได้มากขึ้น
+## เลือกอาการที่เจอ
 
-  ![Screenshot 2026 05 17 012341](/images/Screenshot-2026-05-17-012341.png)
+<AccordionGroup>
+  <Accordion title="ภาพกระตุกหรือ CPU ทำงานหนัก" icon="gauge-high">
+    **FPS Limiter** จำกัดจำนวนภาพต่อวินาที ลองลดทีละนิดแล้วดูว่ายังมองภาพทันไหม ถ้าภาพกระตุกกว่าเดิมให้ปรับกลับ
 
-  <ResponseField name="Enable RAM Cleanup" type="คืออะไร">
-    ช่วยลดการทำงานของ RAM สำหรับแอป Roblox (แนะนำใช้ตัวลดแรมอื่นช่วยด้วย เช่น Mem Reduct, RAMMap)
+    ![การตั้งค่า FPS Limiter](/images/Screenshot-2026-05-17-012341.png)
+  </Accordion>
 
-    ![Screenshot 2026 05 17 012356](/images/Screenshot-2026-05-17-012356.png)
-  </ResponseField>
+  <Accordion title="เปิดหลายจอแล้วหน่วยความจำใกล้เต็ม" icon="memory">
+    **Enable RAM Cleanup** ช่วยจัดการหน่วยความจำที่ Roblox ใช้ ลองเปิดแล้วเทียบค่า RAM ใน Task Manager ก่อนกับหลัง
 
-  <ResponseField name="Enable Network Throttle" type="คืออะไร">
-    กำหนดความเร็วของเน็ต ต่อ 1 จอของ Roblox (ไม่แนะนำให้เปิดเพราะไม่ได้มีประโยชน์อะไร)
-  </ResponseField>
-</ResponseField>
+    ![การตั้งค่า RAM Cleanup](/images/Screenshot-2026-05-17-012356.png)
+  </Accordion>
+
+  <Accordion title="อยากจำกัดเน็ตต่อจอ" icon="wifi">
+    **Enable Network Throttle** จำกัดการใช้เน็ตแยกตามหน้าต่าง ถ้าเน็ตใช้งานได้ปกติ ให้ปิดตัวเลือกนี้ไว้
+  </Accordion>
+</AccordionGroup>
+
+<Columns cols={2}>
+  <Card title="ลดจำนวนจอ" icon="hourglass-half" href="/queue-settings">
+    ตั้งเพดานใน Queue
+  </Card>
+
+  <Card title="ลดขนาดหน้าต่าง" icon="window-restore" href="/windows-settings">
+    ปรับขนาดและจัดตาราง
+  </Card>
+</Columns>

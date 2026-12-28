@@ -1,53 +1,34 @@
 ---
-title: "Account Recovery"
-icon: "key"
-description: "คู่มือการใช้งานฟังชั่น ออโต้แก้แคปช่า, สแกนหน้าและอื่นๆ ผ่านโปรแกรม Storm Launcher"
+title: "เมื่อ Roblox ขอให้กู้บัญชี"
+sidebarTitle: "กู้บัญชี"
+description: "ดูคำที่ขึ้นก่อน เพราะบัญชี Roblox ถูกล็อกกับคีย์ของบริการใช้ไม่ได้เป็นคนละเรื่อง"
+icon: "user-shield"
 ---
 
-<iframe src="https://www.youtube.com/embed/WCnVt1TsosQ" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
+<AccordionGroup>
+  <Accordion title="เห็น Locked หรือ Recovery" icon="lock">
+    **Locked** อาจต้องยืนยันใบหน้า ส่วน **Recovery** ให้กู้บัญชีด้วยอีเมลของคุณเอง เปิด Roblox แล้วทำตามข้อความที่ขึ้น
 
----
+    [เปิดหน้ากู้บัญชีของ Roblox](https://www.roblox.com/login/forgot-password-or-username)
+  </Accordion>
 
-## 🔁 Recovery Provider
+  <Accordion title="เห็น Captcha" icon="puzzle-piece">
+    เปิด Roblox แล้วทำโจทย์ด้วยตัวเอง ถ้าทำเสร็จแล้วยังเข้าไม่ได้ ให้จดข้อความบนจอแล้ว[ติดต่อ Roblox Support](https://www.roblox.com/support)
+  </Accordion>
 
-คือเลือกผู้ให้บริการ ที่ต้องการจะกู้บัญชี สมมุติอยากใช้ร้าน XZIN ในการกู้บัญชีไอดีไก่ตันที่เปิดไว้ สมมุติตอนคุณไม่อยู่แล้วไอดีดันติดแคปช่าขึ้นมา แล้วคุณตั้ง ออโต้แก้แคปช่าไว้มันก็จะส่งแก้แคปช่าไปให้ทางร้านนั้นๆ ให้แก้เองเลย โดยที่เราไม่ต้องเสียเวลามานั่งดูและเข้าเว็บไปแก้เอง ซึ่งตอบโจทย์สำหรับคนที่ทำไก่ตันหลายเครื่องเอามากๆ เพียงแค่เติมเงินเข้าระบบเว็ปนั้นค้างไว้ โดย Provider ที่เรารองรับนั้นมีดังนี้
+  <Accordion title="เห็น Invalid ในหน้า Account" icon="user-xmark">
+    ข้อมูลเข้าสู่ระบบเดิมอาจใช้ไม่ได้แล้ว ลองเข้าสู่ระบบอีกครั้งที่ Roblox ด้วยบัญชีของคุณเอง
+  </Accordion>
 
-- ร้าน XZIN 
-- ร้าน Xenon Hub
-- ร้าน First DDC
-
-_หากใครมีร้านแก้แคปช่า/สแกนหน้าที่เป็นของตัวเอง สามารถติดต่อทางเรามาเพื่อให้เพิ่มได้_ 
-
-![Screenshot 2026 05 16 081419](/images/Screenshot-2026-05-16-081419.png)
-
----
-
-## 🔑 วิธีการตั้งค่าให้มันทำงาน
-
-ให้ไปเอา API Key จากทางร้านนั้นมาครับ ตัวอย่างในภาพแรก API Key จากเว็ปไซต์ [xenonhub.pro](https://xenonhub.pro/) และ [xzin-gen.com](https://xzin-gen.com/) มันหน้าตาจะเป็นแบบนี้ แค่คัดลอกคีย์มาและเอาไปใส่ในโปรแกรมของเราได้เลย อย่าลืมติ๊ก Provider ร้านที่คุณใช้ด้วย ไม่งั้นมันจะไม่ตรงกัน หากไม่รู้ว่า API Key ร้านนั้นอยู่ไหน กรุณาติดต่อร้านนั้นเลย
+  <Accordion title="เห็น Invalid ในหน้า Recovery Provider" icon="key">
+    **Provider** คือชื่อผู้ให้บริการ ส่วน **API Key** เป็นคีย์สำหรับบริการนั้น ตรวจว่าชื่อบริการตรงกับที่ออกคีย์ให้คุณ ถ้าเคยเผยคีย์ ให้ยกเลิกคีย์เดิมแล้วขอใหม่จากผู้ให้บริการ
+  </Accordion>
+</AccordionGroup>
 
 <Warning>
-  ใส่ username:password:cookie ให้ครบ ไม่งั้นมันจะไม่ส่งงานเพื่อไปแก้อัตโนมัติให้
+  เก็บรหัสผ่าน คุกกี้ และรหัสยืนยันไว้กับตัว อย่าส่งให้ใคร แม้คนที่ขอจะบอกว่าเป็นแอดมิน
 </Warning>
 
-<img
-  src="/images/Screenshot-2026-05-17-014316.png"
-  alt="Screenshot 2026 05 17 014316"
-  title="Screenshot 2026 05 17 014316"
-  className="mx-auto"
-  style={{ width:"74%" }}
-/>
-
-<img
-  src="/images/Screenshot-2026-05-17-014516.png"
-  alt="Screenshot 2026 05 17 014516"
-  title="Screenshot 2026 05 17 014516"
-  className="mx-auto"
-  style={{ width:"75%" }}
-/>
-
----
-
-## ⭕ วิธีแก้ไขปัญหา Invalid
-
-ให้ยกเลิกคีย์และลองใหม่อีกครั้ง
+<Card title="ดูแลบัญชีของคุณ" icon="shield-halved" horizontal href="https://en.help.roblox.com/hc/en-us/articles/203313380-Keep-Your-Account-Safe">
+  อ่านคำแนะนำจาก Roblox
+</Card>

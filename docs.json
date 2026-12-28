@@ -12,182 +12,212 @@
     "dark": "/images/XNHEVOLOGO3.png"
   },
   "navigation": {
-    "tabs": [
+    "languages": [
       {
-        "tab": "Storm Manager",
-        "pages": [
-          "storm-manager",
-          "storm-admin"
-        ]
-      },
-      {
-        "tab": "Xenon Hub",
-        "groups": [
+        "language": "th",
+        "default": true,
+        "tabs": [
           {
-            "group": "Xenon Hub",
+            "tab": "Storm Manager",
+            "icon": "layer-group",
             "pages": [
-              "how-to-buy",
-              "redeem-key",
-              "get-scripts",
-              "reset-hwid",
-              "auto-exec",
-              "download"
+              "storm-manager",
+              "storm-admin"
             ]
           },
           {
-            "group": "Project Slayers 2",
-            "pages": [
-              "ps2-introduction",
-              "ps2-autofarm",
-              "ps2-features",
-              "ps2-ouwigahara",
-              "ps2-info",
-              "executor"
+            "tab": "Xenon Hub",
+            "icon": "compass",
+            "groups": [
+              {
+                "group": "เริ่มใช้ Xenon Hub",
+                "icon": "key",
+                "expanded": true,
+                "pages": [
+                  "xenon-hub",
+                  "how-to-buy",
+                  "redeem-key",
+                  "get-scripts",
+                  "reset-hwid",
+                  "download",
+                  "auto-exec"
+                ]
+              },
+              {
+                "group": "Project Slayers 2",
+                "icon": "moon",
+                "expanded": false,
+                "pages": [
+                  "ps2-introduction",
+                  "ps2-autofarm",
+                  "ps2-ouwigahara",
+                  "ps2-features",
+                  "ps2-info",
+                  "executor"
+                ]
+              },
+              {
+                "group": "Untitled Boxing",
+                "hidden": true,
+                "pages": [
+                  "ubg-introduction",
+                  "ubg-features",
+                  "ubg-faq",
+                  "file-1"
+                ]
+              },
+              {
+                "group": "Xenon Tools",
+                "hidden": true,
+                "pages": [
+                  "xenon-tools",
+                  "api-key",
+                  "file",
+                  "captcha-solvers"
+                ]
+              }
             ]
           },
           {
-            "group": "Untitled Boxing",
+            "tab": "Storm Launcher",
+            "icon": "rocket",
             "pages": [
-              "ubg-introduction",
-              "ubg-features",
-              "ubg-faq",
-              "file-1"
-            ]
-          },
-          {
-            "group": "Xenon Tools",
-            "pages": [
-              "xenon-tools",
-              "api-key",
-              "file",
-              "captcha-solvers"
+              {
+                "group": "รู้จัก Launcher",
+                "icon": "house",
+                "expanded": true,
+                "pages": [
+                  "home",
+                  "reviews"
+                ]
+              },
+              {
+                "group": "เปิดเกมครั้งแรก",
+                "icon": "circle-play",
+                "expanded": false,
+                "pages": [
+                  "key-activation",
+                  "get-started"
+                ]
+              },
+              {
+                "group": "ปรับแต่งโปรแกรม",
+                "icon": "sliders",
+                "expanded": false,
+                "pages": [
+                  "queue-settings",
+                  "game-settings",
+                  "windows-settings",
+                  "roblox-installation",
+                  "performance-settings",
+                  "account-recovery",
+                  "storm-presents"
+                ]
+              },
+              {
+                "group": "แก้ปัญหา",
+                "icon": "life-ring",
+                "expanded": false,
+                "pages": [
+                  "account-status",
+                  "solutions"
+                ]
+              }
             ]
           }
         ]
       },
       {
-        "tab": "Storm Launcher",
-        "groups": [
+        "language": "en",
+        "tabs": [
           {
-            "group": "Get Started",
+            "tab": "Storm Manager",
+            "icon": "layer-group",
             "pages": [
-              "home",
-              "reviews",
-              "faq",
-              "key-activation"
+              "en/storm-manager",
+              "en/storm-admin"
             ]
           },
           {
-            "group": "How to use",
-            "pages": [
-              "quickstart",
-              "queue-settings",
-              "account-status",
-              "account-recovery",
-              "roblox-installation",
-              "performance",
-              "solutions",
-              "configuration"
+            "tab": "Xenon Hub",
+            "icon": "compass",
+            "groups": [
+              {
+                "group": "Start here",
+                "icon": "key",
+                "expanded": true,
+                "pages": [
+                  "en/xenon-hub",
+                  "en/how-to-buy",
+                  "en/redeem-key",
+                  "en/get-scripts",
+                  "en/reset-hwid",
+                  "en/download",
+                  "en/auto-exec"
+                ]
+              },
+              {
+                "group": "Project Slayers 2",
+                "icon": "moon",
+                "expanded": false,
+                "pages": [
+                  "en/ps2-introduction",
+                  "en/ps2-autofarm",
+                  "en/ps2-ouwigahara",
+                  "en/ps2-features",
+                  "en/ps2-info",
+                  "en/executor"
+                ]
+              }
             ]
           },
           {
-            "group": "Get Started",
-            "pages": [
-              "home",
-              "reviews",
-              "key-activation",
-              "faq"
-            ]
-          },
-          {
-            "group": "How to use",
-            "pages": [
-              "quickstart-1",
-              "account-status",
-              "account-recovery",
-              "performance",
-              "roblox-installation",
-              "configuration"
-            ]
-          },
-          {
-            "group": "Get Started",
-            "pages": [
-              "home",
-              "reviews",
-              "key-activation",
-              "faq"
-            ]
-          },
-          {
-            "group": "How to use",
-            "pages": [
-              "queue-settings",
-              "account-status",
-              "account-recovery",
-              "roblox-installation",
-              "performance",
-              "solutions",
-              "configuration"
-            ]
-          },
-          {
-            "group": "Getting started",
-            "pages": [
-              "home",
-              "reviews",
-              "key-activation",
-              "faq"
-            ]
-          },
-          {
-            "group": "How to use",
-            "pages": [
-              "",
-              "queue-settings",
-              "account-recovery",
-              "account-status",
-              "roblox-installation",
-              "performance",
-              "solutions",
-              "configuration"
+            "tab": "Storm Launcher",
+            "icon": "rocket",
+            "groups": [
+              {
+                "group": "Overview",
+                "icon": "house",
+                "expanded": true,
+                "pages": [
+                  "en/home",
+                  "en/reviews"
+                ]
+              },
+              {
+                "group": "First launch",
+                "icon": "circle-play",
+                "expanded": false,
+                "pages": [
+                  "en/key-activation",
+                  "en/get-started"
+                ]
+              },
+              {
+                "group": "Settings",
+                "icon": "sliders",
+                "expanded": false,
+                "pages": [
+                  "en/queue-settings",
+                  "en/game-settings",
+                  "en/windows-settings",
+                  "en/roblox-installation",
+                  "en/performance-settings",
+                  "en/account-recovery",
+                  "en/storm-presents"
+                ]
+              },
+              {
+                "group": "Help",
+                "icon": "life-ring",
+                "expanded": false,
+                "pages": [
+                  "en/account-status",
+                  "en/solutions"
+                ]
+              }
             ]
           }
-        ],
-        "pages": [
-          {
-            "group": "ยินดีต้อนรับ",
-            "pages": [
-              "home",
-              "reviews"
-            ]
-          },
-          {
-            "group": "เริ่มต้นใช้งาน",
-            "pages": [
-              "key-activation",
-              "get-started"
-            ]
-          },
-          {
-            "group": "วิธีแก้ปัญหาต่างๆ",
-            "pages": [
-              "solutions",
-              "account-status"
-            ]
-          },
-          {
-            "group": "ตั้งค่าในโปรแกรม",
-            "pages": [
-              "queue-settings",
-              "game-settings",
-              "windows-settings",
-              "roblox-installation",
-              "performance-settings",
-              "account-recovery"
-            ]
-          },
-          "storm-presents"
         ]
       }
     ]

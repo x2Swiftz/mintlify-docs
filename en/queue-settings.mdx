@@ -1,0 +1,43 @@
+---
+title: "Set up your queue"
+sidebarTitle: "Queue and limits"
+description: "Open Queue to choose how many accounts can play at once and how long to wait between launches"
+icon: "hourglass-half"
+---
+
+## Start with these three
+
+| Setting | Try this first |
+| --- | --- |
+| `Duration` | 5 seconds |
+| `Delay` | 15 seconds |
+| `Max Concurrent Accounts` | How many windows you want open at once |
+
+<Tip>
+  Got 5 accounts but only want 2 windows? Set **Max Concurrent Accounts** to **2** and see how your PC handles it
+</Tip>
+
+## Other options
+
+<AccordionGroup>
+  <Accordion title="Minimize windows and check who’s online" icon="window-minimize">
+    - **Auto Minimize** minimizes each game window after launch or reconnect
+    - **Use Presence API** checks online status when you leave the game open without an executor
+  </Accordion>
+
+  <Accordion title="Fill an empty spot" icon="arrows-rotate">
+    **Auto Backfill from Idle** moves in a waiting account when another shows **Finished** or **Banned**
+  </Accordion>
+
+  <Accordion title="What happens during a Roblox check?" icon="user-lock">
+    - **Exclude from In-Use** stops counting Captcha or Locked accounts in your active total
+    - **Captcha • Skip Launching** leaves the account waiting for verification and moves on
+    - **Locked • Kill Running PIDs** closes the Roblox window for the locked account
+
+    The owner still needs to complete the check in Roblox
+  </Accordion>
+</AccordionGroup>
+
+<Card title="Stuck in Queue?" icon="circle-question" href="/en/solutions" horizontal>
+  Check your Per-Account settings
+</Card>

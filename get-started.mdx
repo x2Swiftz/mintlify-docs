@@ -1,108 +1,72 @@
 ---
-title: "Get Started"
-icon: "arrow-up-right-from-square"
-description: "คู่มือสำหรับคนที่ต้องการจะเริ่มต้นใช้งานโปรแกรม Storm Launcher"
+title: "เปิดเกมครั้งแรก"
+sidebarTitle: "เริ่มเปิดเกม"
+description: "หลังเปิดใช้คีย์แล้ว ลองเปิดหนึ่งหน้าต่างก่อน จะได้รู้ทันทีว่าติดตรงไหน"
+icon: "circle-play"
 ---
 
----
+<Info>
+  ถ้ายังไม่ได้เติมคีย์ใน Discord ให้เริ่มที่ [เปิดใช้คีย์ Storm Launcher](/key-activation) ก่อน
+</Info>
 
-## 🗝️ เริ่มต้นโหลดโปรแกรม Storm Manager
+<Steps>
+  <Step title="ล็อกอินด้วยคีย์">
+    ถ้าโปรแกรมถามหา **Storm Key** ให้เปิด Dashboard ของ Storm แล้วคัดลอกคีย์ของตัวเองไปวางในโปรแกรม
 
-ล็อกอินคีย์ของคุณผ่านเว็ปไซต์ [https://cloud.cartier.gg/sign-in](https://cloud.cartier.gg/sign-in)
+    <Accordion title="ดูภาพตำแหน่งคีย์" icon="key">
+      ![หน้าเข้าสู่ระบบ Storm](/images/Screenshot-2026-12-16-032329.png)
 
-![Screenshot 2026 12 16 032329](/images/Screenshot-2026-12-16-032329.png "Screenshot 2026 12 16 032329")
+      ![หน้า Dashboard ของ Storm](/images/Screenshot-2026-12-16-031929.png)
 
----
+      ![ปุ่มคัดลอก Storm Key](/images/Screenshot-2026-12-16-031840.png)
+    </Accordion>
+  </Step>
+  <Step title="เลือกบัญชีของคุณ">
+    กด **Add Accounts** แล้วเลือก **Single** สำหรับบัญชีเดียว ใช้เฉพาะบัญชีที่คุณเป็นเจ้าของ
 
-## ✅ เริ่มต้นใช้งานโปรแกรม
+    <Accordion title="ดูปุ่ม Add Accounts" icon="image">
+      ![ดูปุ่ม Add Accounts](/images/Screenshot-2026-05-17-012238.png)
+    </Accordion>
 
-วิธีล็อกอินโปรแกรมใช้งาน ให้คัดลอกคีย์ที่หน้า Dashboard มาใส่ลงไป 
+    <Warning>
+      เก็บรหัสผ่าน คุกกี้ และรหัสยืนยันไว้กับตัว อย่าส่งให้ใคร แม้คนที่ขอจะบอกว่าเป็นแอดมิน
+    </Warning>
+  </Step>
+  <Step title="เลือกเกมที่จะเข้า">
+    ไปที่ **Game** แล้วตรวจ **Place ID** ถ้าเลือก `Per-Account` ให้ระบุเกมหรือเซิร์ฟเวอร์ของบัญชีนั้นด้วย
 
-![Screenshot 2026 12 16 031929](/images/Screenshot-2026-12-16-031929.png "Screenshot 2026 12 16 031929")
+    [ดูตัวอย่างเลข Place ID](/game-settings)
+  </Step>
+  <Step title="กด Start">
+    เปิดแท็บ **Account** แล้วดูว่าสถานะเปลี่ยนจาก `Queue` เป็น `Launching` หรือยัง ถ้าค้างอยู่ที่เดิมให้ตรวจชื่อเกมอีกครั้ง
+  </Step>
+</Steps>
 
-คัดลอก Storm Key
+<AccordionGroup>
+  <Accordion title="ดูว่าตอนนี้อยู่ขั้นไหน" icon="route">
+    ```mermaid
+    flowchart TD
+      A["กด Start"] --> B["Queue • รอคิว"]
+      B --> C["Launching • กำลังเปิดเกม"]
+      C --> D{"เข้าเกมได้ไหม"}
+      D -->|ได้| E["เล่นต่อได้เลย"]
+      D -->|ยังไม่ได้| F["ดูสถานะใน Account"]
+    ```
+  </Accordion>
 
-![Screenshot 2026 12 16 031840](/images/Screenshot-2026-12-16-031840.png "Screenshot 2026 12 16 031840")
+  <Accordion title="ใช้ Bloxstrap หรือ Fishstrap ได้ไหม" icon="desktop">
+    Storm Launcher จัดการเวอร์ชัน Roblox ในโปรแกรมเอง จึงไม่รองรับการใช้ร่วมกับ Bloxstrap หรือ Fishstrap
 
-<Check>
-  กด Add Accounts เพื่อเริ่มต้นใส่รหัส Roblox ของคุณ หลังจากเสร็จเรียบร้อยแล้วให้กด Start ได้เลย
-</Check>
+    [จัดการเวอร์ชัน Roblox](/roblox-installation)
+  </Accordion>
+</AccordionGroup>
 
-<img
-  src="/images/Screenshot-2026-05-17-012238.png"
-  alt="Screenshot 2026 05 17 012238"
-  title="Screenshot 2026 05 17 012238"
-  className="mx-auto"
-/>
-
-## ⚠️ คำเตือน [สำคัญ ห้ามข้ามขั้นตอนนี้] ⚠️
-
-ให้เอาไฟล์ `api.luau` ในโฟลเดอร์ของ Storm Lauuncher เอาเข้าใส่เข้าไปใน AutoExec ของตัวรันที่คุณใช้งานด้วย ไม่งั้นคุณจะติดปัญหาแน่นอน เช่น ทำไมมันออโต้รีจอยเรื่อยๆไม่หยุด, ทำไมไอดีหลุดแล้วมันไม่กลับมาเปิดต่อให้เป็นต้น
-
-![Screenshot 2026 06 07 090947](/images/Screenshot-2026-06-07-090947.png "Screenshot 2026 06 07 090947")
-
----
-
-## 👤 Manual Login
-
-คือล็อคอินแบบ ใส่ Username และ Password โดยจะมีแบบใส่รหัสเดี่ยวๆ (Single) หรือถ้าล็อคอินหลายตัว ให้กดเลือกแบบ Multi ไปได้เลย โดยตัวอย่างการใส่รหัสผ่านก็ `username:password` แบบนี้เลย
-
-```text 📃 ตัวอย่างการใส่รหัส โดยบรรทัดละ 1 บัญชี
-x2Swiftz:12345678
-Androssy:12345678
-Alphes_1:12345678
-```
-
-<img
-  src="/images/Screenshot-2026-05-17-012731.png"
-  alt="Screenshot 2026 05 17 012731"
-  title="Screenshot 2026 05 17 012731"
-  className="mx-auto"
-  style={{ width:"73%" }}
-/>
-
----
-
-## 🍪 Import Cookies
-
-เหมือนแบบ Manual Login แค่ใส่คุกกี้ของคุณไปด้วย โดยปกติคุณซื้อไอดีไก่จากร้านเจนต่างๆ เขาจะมีให้พร้อมเลย โดยที่ไม่ต้องไปกดเก็ทเอาเอง
-
-<img
-  src="/images/Screenshot-2026-05-17-013014.png"
-  alt="Screenshot 2026 05 17 013014"
-  title="Screenshot 2026 05 17 013014"
-  className="mx-auto"
-  style={{ width:"73%" }}
-/>
-
----
-
----
-
-## 😭 รหัสของคุณขึ้นสถานะแปลกๆ?
-
-ให้ลองอ่านด้านล่างนี้ดู เผื่อช่วยปัญหาที่คุณเจอมาได้ 👇
-
-<CardGroup cols={2}>
-  <Card title="Account Status" icon="circle-user" href="/account-status">
-    คลิ๊กที่นี่ เพื่อเช็คปัญหาเรื่องสถานะไอดี
+<Columns cols={2}>
+  <Card title="สถานะที่เห็นแปลว่าอะไร" icon="user-clock" href="/account-status">
+    ดูคำแปลในหน้า Account
   </Card>
 
-  <Card title="Solutions" icon="code" href="/solutions">
-    คลิ๊กที่นี่ เพื่อดูวิธีแก้ปัญหาต่างๆ
+  <Card title="เปิดแล้วเด้งออก" icon="circle-question" href="/solutions">
+    ตรวจคิว การตั้งค่า และเวอร์ชันเกม
   </Card>
-</CardGroup>
-
----
-
-<Accordion title="ใช้โปรแกรม Bloxstrap หรือ Fishstrap ได้ไหม" defaultOpen icon="file" iconType="sharp-solid">
-  เข้าใจว่าบางตัวรันบังคับให้ใช้เพราะบางทีเวอร์ชั่น Roblox ของคุณมันไม่ตรงกับที่ตัวรันรองรับ แต่เรามีตัวย้อนเวอร์ชั่น และอัปเดตเป็นเวอร์ชั่นล่าสุดภายในตัว และที่สำคัญเราได้ปรับแต่ง Roblox ให้กินสเปคน้อยลง เพราะงั้นคุณไม่สามารถใช้กับโปรแกรม Roblox พวกนี้ได้
-
-  <img
-    src="/images/Bloxstrap-full-dark.png"
-    alt="Bloxstrap Full Dark"
-    title="Bloxstrap Full Dark"
-    className="mx-auto"
-    style={{ width:"70%" }}
-  />
-</Accordion>
+</Columns>

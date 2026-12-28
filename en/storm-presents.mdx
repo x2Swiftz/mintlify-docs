@@ -1,0 +1,135 @@
+---
+title: "Try a Launcher preset"
+sidebarTitle: "Settings preset"
+description: "A preset is a saved set of options. Check the numbers before replacing your file"
+icon: "sliders"
+---
+
+## Kaitun Mode
+
+| Setting | Saved value |
+| --- | --- |
+| Duration and Delay | 5 and 15 seconds |
+| Account limit | 30 |
+| Frame limit | 15 FPS |
+| Window grid | 10 × 10 |
+| Window size | 200 × 150 pixels |
+
+<Tip>
+  30 is the limit in this preset. Start with one window and adjust it in [Queue](/en/queue-settings)
+</Tip>
+
+## Before you change the file
+
+<Steps>
+  <Step title="Close the game and app">
+    Save your progress, close all Roblox windows and quit Storm Launcher
+  </Step>
+
+  <Step title="Keep a backup">
+    Copy `config.json` to `config-backup.json` in the app folder. Keep the backup private as it may contain keys
+  </Step>
+
+  <Step title="Paste your settings">
+    Open `config.json` in a text editor. Use `Ctrl + A` to select all, `Ctrl + V` to paste and `Ctrl + S` to save
+
+    <Warning>
+      Replacing the file clears your saved settings, including any game IDs and keys in it
+    </Warning>
+
+    <Accordion title="View and copy config.json" icon="code">
+      ```json
+      {
+        "duration": 5,
+        "place_id": null,
+        "private_link_code": null,
+        "auto_create_private_server": false,
+        "job_id": null,
+        "delay": 15,
+        "max_concurrent": 30,
+        "performance_mode": true,
+        "auto_minimize": true,
+        "auto_minimize_delay": 60,
+        "multi_instance": true,
+        "use_presence": false,
+        "auto_downgrade": false,
+        "roblox_version_hash": null,
+        "auto_restart_seliware": false,
+        "auto_launch_seliware": false,
+        "auto_restart_seliware_window_secs": null,
+        "auto_restart_isaeva": false,
+        "auto_launch_isaeva": false,
+        "fps": {
+          "enabled": true,
+          "limit": 15
+        },
+        "clear_ram": true,
+        "network_throttle": {
+          "enabled": false,
+          "max_bandwidth_kbps": 512
+        },
+        "recovery": {
+          "enabled": false,
+          "api_key": "",
+          "provider": "firstddc",
+          "api_keys": {}
+        },
+        "captcha_solver": {
+          "enabled": false,
+          "api_key": "",
+          "provider": "xenon",
+          "api_keys": {
+            "xenon": ""
+          }
+        },
+        "captcha_handling": {
+          "skip_launching": true,
+          "skip_captcha": false
+        },
+        "locked_handling": {
+          "skip_launching": true,
+          "skip_locked": true
+        },
+        "age_check_handling": {
+          "skip_age_check": true
+        },
+        "face_unlock": {
+          "enabled": false,
+          "api_key": "",
+          "provider": "xenon",
+          "api_keys": {}
+        },
+        "stormlogs_sync": {
+          "enabled": true,
+          "api_key": "",
+          "apply_deletions": false
+        },
+        "smart_server": {
+          "enabled": true
+        },
+        "lite_mode": false,
+        "auto_backfill_idle": true,
+        "auto_close": {
+          "enabled": false,
+          "interval_minutes": 120
+        },
+        "auto_block": {
+          "enabled": false,
+          "recheck_interval_secs": 300
+        },
+        "windows": {
+          "unlock_size": true,
+          "auto_arrange": true,
+          "auto_resize": true,
+          "size_grid": "10x10",
+          "cell_size": "200x150"
+        }
+      }
+      ```
+    </Accordion>
+  </Step>
+
+  <Step title="Double-check your settings">
+    Reopen the app and check your game and window limit. To undo the change, close the app and copy your backup back to `config.json`
+  </Step>
+</Steps>

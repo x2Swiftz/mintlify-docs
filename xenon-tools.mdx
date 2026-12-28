@@ -1,49 +1,38 @@
 ---
-title: "วิธีใช้ Xenon Tools"
-icon: "arrows-rotate-reverse"
-description: "รวมวิธีการใช้งานตัวช่วยแก้แคปช่าและบริการอื่นๆของร้านเรา"
+title: "Xenon Tools และบัญชี Roblox"
+sidebarTitle: "ปัญหาบัญชี"
+description: "เลือกข้อความที่ขึ้นบนจอ เพื่อดูว่าบัญชีของคุณต้องยืนยันอะไร"
+icon: "user-shield"
 ---
 
-## 🛠️ อะไรคือ Xenon Tools
+<Columns cols={2}>
+  <Card title="ขึ้น CAPTCHA" icon="puzzle-piece" href="/captcha-solvers">
+    Roblox ขอให้ยืนยันว่าเป็นคนใช้งาน
+  </Card>
 
-คือเครื่องมือที่เอาไว้ช่วยแก้ไขรหัสของคุณไม่ว่าจะติด Catpcha ก่อนเข้าเกม , ไอดีติดให้สแกนหน้า , ล็อกอินแล้วขึ้นให้กู้บัญชี ซึ่งบริการของเราจะมาช่วยตรงนี้สำหรับลูกค้าที่เปิดหลายจอ ทำไอดีไก่ตันขายนั่นแหละ เพราะรหัสไก่จะติดปัญหาพวกนี้เยอะแทบทุกวัน
+  <Card title="ขึ้นรูปกุญแจ" icon="lock" href="/file">
+    ตรวจอีเมลและวิธีกู้บัญชี
+  </Card>
 
-<Check>
-  🔗 [https://xenonhub.pro/tools](https://xenonhub.pro/tools)
-</Check>
+  <Card title="มีปัญหากับ API Key" icon="key" href="/api-key">
+    ตรวจคีย์ที่ใช้เชื่อมบริการ
+  </Card>
 
-![Screenshot 2026 05 21 234433](/images/Screenshot-2026-05-21-234433.png)
+  <Card title="ขึ้น Locked หรือ Recovery" icon="user-lock" href="/account-recovery">
+    ดูความหมายใน Storm Launcher
+  </Card>
+</Columns>
 
----
+<Warning>
+  เก็บรหัสผ่าน คุกกี้ และรหัสยืนยันไว้กับตัว อย่าส่งให้ใคร แม้คนที่ขอจะบอกว่าเป็นแอดมิน
+</Warning>
 
-## ✅ ขั้นตอนในการใช้งาน
+<Accordion title="Full Combo คืออะไร" icon="circle-question">
+  ข้อมูลชุดนี้อาจมีทั้งชื่อผู้ใช้ รหัสผ่าน และคุกกี้ที่ใช้เข้าบัญชี ใครได้ไปอาจเข้าบัญชีแทนคุณได้ ถ้าเผลอส่งไปแล้ว ให้เปลี่ยนรหัสผ่าน ออกจากระบบในเครื่องอื่น และเปิดการยืนยันสองขั้นตอน
 
-เลือกบริการที่คุณต้องการ ตัวอย่างเช่น คุณต้องการที่จะแก้ Captcha ในเกม 
+  [วิธีดูแลบัญชีจาก Roblox](https://en.help.roblox.com/hc/en-us/articles/203313380-Keep-Your-Account-Safe)
+</Accordion>
 
-- ในช่องอินพุต จะเขียนบอกไว้เลยว่าต้องใส่ `username:password:cookie` มา
-- ตามปกติถ้าหากคุณซื้อไอดีไก่ตันมา คุณจะได้แบบ `Full Combo` มาครบอยู่แล้ว
-- แต่ถ้าคุณไม่มี Cookie จริงๆ สามารถใช้โปรแกรม `Storm Launcher` ของเราไปเอาได้
-- └  วิธีเอา Cookie ผ่านโปรแกรมเรา ให้เลื่อนลงมาด้านล่างเพื่ออ่านได้เลย
-- หากไม่มีโปรแกรม Storm Launcher สามารถใช้บริการ `ล็อกอินบัญชี` ได้ ราคา 0.5฿ / 1 ไอดี
-
-<Frame>
-  ![Screenshot 2026 06 10 030022](/images/Screenshot-2026-06-10-030022.png)
-</Frame>
-
-```actionscript-3 📃 ตัวอย่างการใส่รหัส โดยบรรทัดละ 1 บัญชี
-x2Swiftz:12345678:_|WARNING:-DO-NOT-SHARE-THIS.--Sharing-this-will-allow-someone-to-log-in-as-you-and-to-steal-your-ROBUX-and-items.
-Androssy:12345678:_|WARNING:-DO-NOT-SHARE-THIS.--Sharing-this-will-allow-someone-to-log-in-as-you-and-to-steal-your-ROBUX-and-items.
-Alphes_1:12345678:_|WARNING:-DO-NOT-SHARE-THIS.--Sharing-this-will-allow-someone-to-log-in-as-you-and-to-steal-your-ROBUX-and-items.
-```
-
----
-
-## 🍪 วิธีเอา Cookie จาก Storm Launcher
-
-คลิ๊กขวาที่ชื่อบัญชีนั้น และเลือก `Copy` → `Full Combo (+cookie)` ก็จะได้ข้อความมาครบแล้ว ก็สามารถเอาไปวางส่งงานแก้ Captcha ได้แล้วนั่นเอง
-
-<Frame>
-  ![Screenshot 2026 06 10 030447](/images/Screenshot-2026-06-10-030447.png)
-</Frame>
-
----
+<Card title="สอบถามเรื่อง Xenon Tools" icon="comments" horizontal href="https://discord.gg/xenonhub">
+  บอกชื่อบริการกับข้อความที่พบ โดยไม่ต้องส่งข้อมูลล็อกอิน
+</Card>

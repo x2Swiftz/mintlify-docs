@@ -1,43 +1,43 @@
 ---
-title: "Queue Settings"
+title: "ตั้งคิวเปิดเกม"
+sidebarTitle: "คิวและจำนวนจอ"
+description: "เปิดแท็บ Queue เพื่อกำหนดจำนวนบัญชีที่เล่นพร้อมกันและเวลาระหว่างการเปิดเกม"
 icon: "hourglass-half"
-description: "รวมคำอธิบายแต่ละฟังชั่นของแท็บ Queue ในโปรแกรม Storm Launcher"
 ---
 
-## ⏳ คำแนะนำตั้งค่า Delay
+## ตั้ง 3 ช่องนี้ก่อน
 
-<Card title="Duration / Delay" type="tip" horizontal>
-  แนะนำตั้ง 5 และ 15 วินาที
+| ชื่อช่อง | ค่าที่แนะนำให้ลอง |
+| --- | --- |
+| `Duration` | 5 วินาที |
+| `Delay` | 15 วินาที |
+| `Max Concurrent Accounts` | จำนวนจอที่อยากเปิดพร้อมกัน |
+
+<Tip>
+  มี 5 บัญชี แต่อยากเปิดพร้อมกันแค่ 2 จอ ให้ตั้ง **Max Concurrent Accounts** เป็น **2** แล้วดูว่าเครื่องยังทำงานลื่นไหม
+</Tip>
+
+## ตัวเลือกอื่นใน Queue
+
+<AccordionGroup>
+  <Accordion title="ย่อหน้าต่างและเช็กว่าเกมยังเปิดอยู่" icon="window-minimize">
+    - **Auto Minimize** ย่อหน้าต่างเกมให้หลังเปิดหรือเข้าใหม่
+    - **Use Presence API** ตรวจสถานะออนไลน์ของบัญชี เหมาะกับการเปิดเกมค้างไว้โดยไม่ใช้ตัวรัน
+  </Accordion>
+
+  <Accordion title="ให้บัญชีที่รออยู่เข้าแทน" icon="arrows-rotate">
+    **Auto Backfill from Idle** ดึงบัญชีที่ว่างมาแทนเมื่อบัญชีเดิมขึ้น `Finished` หรือ `Banned`
+  </Accordion>
+
+  <Accordion title="เมื่อ Roblox ขอให้ยืนยันตัวตน" icon="user-lock">
+    - **Exclude from In-Use** เอาบัญชีที่ติด Captcha หรือ Locked ออกจากจำนวนที่กำลังใช้งาน บัญชีอื่นจึงอาจเข้ามาแทน
+    - **Captcha • Skip Launching** พักบัญชีที่รอยืนยันแล้วไปที่บัญชีถัดไป
+    - **Locked • Kill Running PIDs** ปิดหน้าต่าง Roblox ของบัญชีที่ล็อกอยู่
+
+    การเปลี่ยนคิวไม่ได้ปลดล็อกบัญชี เจ้าของต้องยืนยันกับ Roblox เอง
+  </Accordion>
+</AccordionGroup>
+
+<Card title="กด Start แล้วคิวยังนิ่ง" icon="circle-question" horizontal href="/solutions">
+  ดูวิธีตรวจโหมด Per-Account
 </Card>
-
-### 👥 **Max Concurrent Accounts**
-
-สามารถกำหนดได้ว่า จะให้เปิดกี่ไอดี เผื่อใคร Login รหัสไก่ไว้เยอะกว่าที่กำหนด มันจะได้ไม่ต้องเสียเวลามานั่งกดติ๊ก Finished เอง
-
-### ⚡ **Auto Minimize**
-
-ออโต้พับจอ เผื่อเกมเด้งออก แล้วมันจะรีจอยใหม่ซึ่งถ้ามันหลุดหมด แล้วไม่ได้ใช้ออโต้พับจออาจจะทำให้การทำงานของคอมเรา ใช้เยอะกว่าเดิม และทำให้มีปัญหาได้ เลยแนะนำว่าให้ตั้งไว้จะดีมากๆ
-
-### 🔒 Captcha / **Locked - Exclude from In-Use**
-
-<Warning>
-  แนะนำให้ปิดไว้ เพราะตัวนี้ถ้ากรณีที่ตัวไก่ตัวไหนติด Locked หรือ Captcha มันจะออกเกมแล้วไปฟามไอดีใหม่ที่ล็อกอินค้างไว้เลย
-</Warning>
-
-### 📝 **Auto Backfill from Idle**
-
-ถ้าไอดีไหนโดนแบน หรือตัวไหนติ๊ก Finished แล้ว มันจะเปิดไอดีอื่นต่อให้เลย
-
-### 🔐 **Use Presence API**
-
-<Warning>
-  เหมาะกับคนที่ไม่ได้ใช้ตัวรัน และอยาก AFK เปิดไว้เฉยๆ แต่ถ้าใครใช้ตัวรันก็ปิดฟังชั่นนี้ไปได้เลย
-</Warning>
-
-### ▶️ **Captcha — Skip Launching**
-
-หากไอดีไหนติดแคปช่า มันจะไม่เปิดไอดีนั้นและไปเปิดไอดีที่ไม่ติดแคปช่าแทน
-
-### ▶️ **Locked — Kill Running PIDs**
-
-หากไอดีไหนติดล็อค มันจะปิด Roblox ตัวนั้นทิ้งไปเลย

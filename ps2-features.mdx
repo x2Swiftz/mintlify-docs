@@ -1,234 +1,99 @@
 ---
-title: "คำอธิบายฟังก์ชั่น"
-icon:
-  name: "info-circle"
-  style: "regular"
-  library: "fontawesome"
-description: "ไกด์: รวมคำอธิบายฟังก์ชั่นต่างๆในสคริปต์ของ Xenon Hub โดยถ้าคำอธิบายอันไหนที่ขาดหายไปแสดงว่า เราได้เขียนคู่มือและอธิบายการทำงานไปแล้วในหน้าอื่นๆ ลองไปดูหน้า ฟาร์มลงดันเจี้ยนไม่ก็ตั้งค่าฟาร์มยังไงบ้าง ได้เลย!"
+title: "เมนูใน Project Slayers 2"
+sidebarTitle: "คู่มือแต่ละเมนู"
+description: "กดชื่อแท็บที่เห็นในเกมเพื่อดูความหมายของแต่ละปุ่ม"
+icon: "sliders"
 ---
 
-## แท็บ Farming
+## เก็บของและอัปเกรด
 
-### 🧰 Selaed Chest
+<AccordionGroup>
+  <Accordion title="Farming • กล่องและเขาอสูร" icon="box">
+    **Sealed Chest** เลือกกล่อง T1 ถึง T3 โหมด **Normal** สู้กับศัตรูทั่วไป ส่วน **Yeti** ไปหาบอสในถ้ำ ถ้ายังเรียกบอสไม่ได้ จะหา Frozen Heart ก่อน
 
-ออโต้ฟาร์มกล่องที่เกิดอยู่ตามแมพ โดยจะมีให้เลือกตั้งแต่ T1 - T3  ส่วน Mode ก็จะมี
+    **Demon Horn** หาเขาอสูรจากศัตรูที่ดรอป ใช้เรียนปราณได้
 
-`Normal` ⭢ ฟาร์มมอนทั่วไป ตามรูปด้านล่าง
+    ![Sealed Chest](/images/Screenshot-2026-09-28-103945.png)
 
-`Yeti`⭢ ฟาร์มบอสเยติที่อยู่ในถ้ำ ถ้าเสกไม่ได้มันจะไปฟาร์ม Frozen Heart มาให้ก่อน
+    ![Demon Horn](/images/Screenshot-2026-10-09-221353-1.png)
+  </Accordion>
 
-<img
-  src="/images/Screenshot-2026-09-28-103945.png"
-  alt="Screenshot 2026 09 28 103945"
-  title="Screenshot 2026 09 28 103945"
-  style={{ width:"53%" }}
-/>
+  <Accordion title="Questlines • พ่อค้าและการคราฟต์" icon="hammer">
+    **Auto Find Black Marketer** ซื้อของที่เลือกอย่างละชิ้นเมื่อเจอพ่อค้า
 
-### 😈  Demon Horn
+    **Auto Craft** คราฟต์เมื่อวัตถุดิบครบ ถ้ายังขาด ระบบจะแสดงชื่อและจำนวนที่ต้องหาเพิ่ม คุณต้องหาวัตถุดิบเอง
 
-ออโต้ฟาร์มเขา Demon Horns ไว้เอาไปเรียนปราณ หรือทำอย่างอื่น มันจะวาร์ปไปฟาร์มมอนทั้งหมดที่มีโอกาสดรอป Demon Horns แค่นั้นเลย
+    ![รายการวัตถุดิบที่ขาด](/images/Screenshot-2026-10-09-080422-1.png)
+  </Accordion>
 
-<img
-  src="/images/Screenshot-2026-10-09-221353-1.png"
-  alt="Screenshot 2026 10 09 221353 1"
-  title="Screenshot 2026 10 09 221353 1"
-  style={{ width:"80%" }}
-/>
+  <Accordion title="Auto Refine • ตีบวกอาวุธ" icon="wand-magic-sparkles">
+    | ช่อง | ความหมาย |
+    | --- | --- |
+    | Items | เลือกอาวุธ |
+    | Stop at | หยุดเมื่อตีถึงระดับนี้ |
+    | Guard from | เริ่มใช้ของกันแตกที่ระดับนี้ |
+    | Keep | จำนวน Refinement Guard ที่เก็บไว้ |
+    | Keep Wen | เงินที่ต้องเหลือหลังตีบวก |
 
----
+    ![Auto Refine](/images/Screenshot-2026-10-10-071729.png)
 
-## แท็บ Questlines
+    ![การใช้ Guard](/images/Screenshot-2026-10-10-073501.png)
 
-### ⚫  Auto Find Black Marketer
+    ![ตัวอย่างการตั้งค่าตีบวก](/images/Screenshot-2026-10-10-073508.png)
+  </Accordion>
 
-ออโต้หาพ่อค้า ที่สุ่มเกิด อันนี้ถ้าเราอยากให้มันซื้อไอเทมอะไร ติ๊กไปได้เลย เลือกได้หลายอย่างถ้ามันเกิดมันก็จะวาร์ปไปซื้อให้เองอัตโนมัติ ในระหว่างที่คุณเปิดฟาร์มอย่างอื่นอยู่อะนะ เช่นฟาร์มบอสอยู่ไรงี้
+  <Accordion title="Sidequests และ Schematics • เควสต์กับแบบแปลน" icon="scroll">
+    ทำเควสต์ **Ginzo** เพื่อปลดล็อกการขายของให้เขา ส่วน **Auto Schematics** ใช้เก็บชิ้นส่วนแบบแปลน ถ้าไม่พบชื่ออาวุธ แสดงว่ายังไม่มีในรายการ
 
-<Check>
-  มันจะซื้อให้อย่างละชิ้นเท่านั้น ไม่ได้ซื้อจนตังค์หมดตัวนะครับ!
-</Check>
+    ![Sidequests](/images/Screenshot-2026-10-09-221525.png)
 
-### ⚒️  Auto Craft
+    ![Schematics](/images/Screenshot-2026-10-10-074158.png)
+  </Accordion>
+</AccordionGroup>
 
-ออโต้คราฟให้อัตโนมัติตามชื่อเลย ไม่มีอะไร  ไม่ได้ออโต้ฟาร์มไปหาของด้วย ถ้าของพอมันก็คราฟให้เลยและก็ถ้าเปิดค้างไว้มันก็จะบอกว่า เหลือของชิ้นไหนและต้องการอีกกี่อันบ้าง
+## ตกปลา ฝึกปราณ และหน้าจอ
 
-<img
-  src="/images/Screenshot-2026-10-09-080422-1.png"
-  alt="Screenshot 2026 10 09 080422 1"
-  title="Screenshot 2026 10 09 080422 1"
-  style={{ width:"78%" }}
-/>
+<AccordionGroup>
+  <Accordion title="Fishing • ปลดล็อกเหยื่อและเบ็ด" icon="fish">
+    **Auto Unlock Fish Head** ต้องมีเลเวล 70 ขึ้นไป `Not Started [One-time]` คือยังไม่เคยทำ ส่วน `Completed` คือทำแล้ว
 
-### 🔨  Auto Refine
+    **Auto Unlock Legendary Rod** ทำเควสต์ผ่านการตกปลาหลายรอบ
 
-ออโต้ตีบวกอาวุธ
+    ![เควสต์ปลดล็อกเบ็ด](/images/Screenshot-2026-10-10-072546.png)
+  </Accordion>
 
-`Guard from` ⭢  เริ่มใช้ตัวกันแตก Refinementt Guard ตอนตีบวกเท่าไหร่ 
+  <Accordion title="Fishing • เลือกจุด เบ็ด และเหยื่อ" icon="water">
+    | เมนู | ทำอะไร |
+    | --- | --- |
+    | Auto Fishing | ตกปลาอัตโนมัติ |
+    | Auto Teleport to Safe Spot | ไปจุดตกปลา |
+    | Rod Select | เลือกเบ็ด หรือใช้ Smart |
+    | Upgrade Rod | ซื้อเบ็ดใหม่เมื่อผ่านเงื่อนไข |
+    | Bait Select / Use Bait | เลือกเหยื่อและหยิบมาใช้ |
+    | Auto Restock Bait | ซื้อเพิ่มเมื่อเหยื่อหมด |
 
-`Keep` ⭢  ให้มันเก็บ Refinement Guard เหลือเท่าไหร่
+    ![การตั้งค่าเบ็ด](/images/Screenshot-2026-10-10-072721.png)
 
-`Keep Wen` ⭢ ถ้าอยากให้ตังเหลือเท่าไหร่ก็ปรับเอาได้เลย
+    ![การตั้งค่าเหยื่อ](/images/Screenshot-2026-10-10-072652.png)
+  </Accordion>
 
-`Items` ⭢  เลือกอาวุธที่ต้องการจะตี
+  <Accordion title="Breathing • ฝึกปราณ" icon="wind">
+    นักล่าอสูรใช้ **Buy Gourd** ซื้อน้ำเต้าและ **Auto Gourd** ฝึกเป่า หากต้องการฝึกถึงเลเวล 4 ลองใช้ **Large Gourd**
 
-`Stop at `⭢  ให้มันหยุดตีบวก ตอนบวกเท่าไหร่
+    ![ซื้อและใช้น้ำเต้า](/images/Screenshot-2026-10-09-221759.png)
 
-<img
-  src="/images/Screenshot-2026-10-10-071729.png"
-  alt="Screenshot 2026 10 10 071729"
-  title="Screenshot 2026 10 10 071729"
-  style={{ width:"64%" }}
-/>
+    ![ระดับปราณ](/images/Screenshot-2026-09-28-104655.png)
+  </Accordion>
 
-<img
-  src="/images/Screenshot-2026-10-10-073501.png"
-  alt="Screenshot 2026 10 10 073501"
-  title="Screenshot 2026 10 10 073501"
-  style={{ width:"64%" }}
-/>
+  <Accordion title="Window • ปุ่มลัด สถิติ และจอดำ" icon="display">
+    **Input** เปลี่ยนปุ่มเปิดเมนู ส่วน **Streamer Mode** ซ่อนชื่อบนจอเวลาถ่ายคลิป
 
-<img
-  src="/images/Screenshot-2026-10-10-073508.png"
-  alt="Screenshot 2026 10 10 073508"
-  title="Screenshot 2026 10 10 073508"
-  style={{ width:"64%" }}
-/>
+    **Show Farm Tracker** แสดงเวลา เงิน และของที่ได้ ถ้าจอดำให้ดูว่าเปิด **Disable 3D Render** อยู่ไหม ปิดตัวเลือกนี้เพื่อให้ภาพกลับมา
 
----
+    ![ตัวเลือกหน้าจอ](/images/Screenshot-2026-10-09-221547.png)
 
-## แท็บ Sidequests
+    ![Farm Tracker](/images/Screenshot-2026-10-09-221608.png)
 
-### ออโต้ทำเควสต่างๆ ตามที่เขียนบอกไว้
-
-เช่นทำเควส Ginzo ก็จะเป็นเควสที่ทำแล้วจะปลดล็อคให้ขายของกับ NPC นั้นได้
-
-<img
-  src="/images/Screenshot-2026-10-09-221525.png"
-  alt="Screenshot 2026 10 09 221525"
-  title="Screenshot 2026 10 09 221525"
-  style={{ width:"83%" }}
-/>
-
----
-
-## แท็บ Window
-
-### 🕶️ Streamer Mode
-
-ฟังก์ชั่นมีไว้สำหรับคนที่ต้องการปิดชื่อในเกมทั้งหมด เหมาะสำหรับคนแคปรูปภาพ/ถ่ายคลิป/ไลฟ์สตรีม มันจะปิดชื่อบนขวาตอนคุณกด Tab และปิดชื่อตอนตีบอสต่างๆ รวมถึงปิดชื่อคนอื่นทั้งหมดในเซิฟ โดยมันจะสุ่มชื่อมั่วๆทั้งหมด เพราะงั้นไม่มีทางไหนที่แอดมินจะเข้าเซิฟมาหาคุณในระหว่างที่คุณไลฟ์สตรีมได้ 
-
-<img
-  src="/images/Screenshot-2026-10-09-221547.png"
-  alt="Screenshot 2026 10 09 221547"
-  title="Screenshot 2026 10 09 221547"
-  style={{ width:"81%" }}
-/>
-
-### ⌨️ Input
-
-เป็นปุ่มลัด เปิดปิดเมนูโปร สามารถตั้งปุ่มไว้ได้แค่เมาส์ไปคลิ๊กตรง RightControl ตามภาพ แล้วเลือกปุ่มที่จะให้มันเปิด แค่นี้เลย
-
-### 🧭 Show Farm Tracker
-
-เป็นเมนูบอกสแตทต่างๆ ว่าเปิดฟาร์ม มากี่ชั่วโมงแล้ว ได้เงินและได้ของไรมาเพิ่มบ้าง แต่ถ้าอยากพับจอฟาม กด Disable 3D Render เพื่อให้จอมันสีดำ แบบภาพที่ 2 ช่วยทำให้การทำงานของ GPU ลดน้อยลง เวลาเราเปิดฟาร์มและเล่นเกมหรือทำอย่างอื่น 
-
-![Screenshot 2026 10 09 221608](/images/Screenshot-2026-10-09-221608.png "Screenshot 2026 10 09 221608")
-
-![Screenshot 2026 10 09 221706](/images/Screenshot-2026-10-09-221706.png "Screenshot 2026 10 09 221706")
-
----
-
-## แท็บ Fishing
-
-### 🔓 Auto Unlock Fish Head
-
-ออโต้ทำเควสปลดล็อคให้ซื้อเหยื่อหัวปลาได้ โดยเลเวลต้อง 70+ ขึ้นไป หากขึ้นว่า
-
-`Not Started [One-time]` ⭢ ยังไม่เคยทำเควสนี้
-
-`Completed` ⭢ ทำเควสนี้เสร็จเรียบร้อยแล้ว
-
-### 🏅 Auto Unlock Legendary Rod
-
-ออโต้ทำเบ็ดที่ดีที่สุดในเกม โดยมันจะตกปลาไปเรื่อยๆ ใช้เวลาสักพักเลยแหละ เอาง่ายๆ กดเปิดค้างไว้มันทำให้หมดทุกอย่างเลย นอนอ้วนรอไปได้เลย
-
-<img
-  src="/images/Screenshot-2026-10-10-072546.png"
-  alt="Screenshot 2026 10 10 072546"
-  title="Screenshot 2026 10 10 072546"
-  style={{ width:"78%" }}
-/>
-
----
-
-### ⚙️ Settings ต่างๆของ Fishing
-
-`Auto Fishing` ⭢ ออโต้ตกปลาให้อัตโนมัติ
-
-`Auto Teleport to Safe Spot` ⭢ วาร์ปไปจุดที่จะตกปลา
-
-`Rod Select`⭢ เลือกเบ็ดที่ดีที่สุดให้ (หากเลือกเป็น Smart)
-
-`Upgrade Rod`⭢ ถ้าเงื่อนไขผ่านแล้ว มันจะไปซื้อเบ็ดอีกอันให้
-
-`Bait Select`⭢ เลือกเหยื่อที่ต้องการจะให้เอาไปตกปลา
-
-`Use Bait`⭢ หยิบเหยื่อที่คุณเลือกไว้มา
-
-`Auto Restock Bait`⭢ หากเหยื่อหมด มันจะไปซื้อในร้านค้าให้อัตโนมัติ
-
-<img
-  src="/images/Screenshot-2026-10-10-072721.png"
-  alt="Screenshot 2026 10 10 072721"
-  title="Screenshot 2026 10 10 072721"
-  style={{ width:"74%" }}
-/>
-
-<img
-  src="/images/Screenshot-2026-10-10-072652.png"
-  alt="Screenshot 2026 10 10 072652"
-  title="Screenshot 2026 10 10 072652"
-  style={{ width:"74%" }}
-/>
-
----
-
-## แท็บ Breathing
-
-### 🧴 Auto Gourd & Buy Gourd
-
-ออโต้เป่าน้ำเต้า ของฝั่งนักล่าอสูร แนะนำให้ซื้อ Large Gourd เพื่อให้มัน Lv.4 ไวๆ
-
-<img
-  src="/images/Screenshot-2026-10-09-221759.png"
-  alt="Screenshot 2026 10 09 221759"
-  title="Screenshot 2026 10 09 221759"
-  style={{ width:"72%" }}
-/>
-
-<img
-  src="/images/Screenshot-2026-09-28-104655.png"
-  alt="Screenshot 2026 09 28 104655"
-  title="Screenshot 2026 09 28 104655"
-  style={{ width:"72%" }}
-/>
-
----
-
-## แท็บ Schematics
-
-### 🖨️  Auto Schematics
-
-ออโต้เก็บชิ้นบลูปริ้นท์ไว้คราฟไอเทมต่างๆ แค่วาร์ปไปเก็บเฉยๆ ไม่มีอะไร
-
-<Warning>
-  อันไหนที่ไม่มีแสดงว่าผมยังไม่ได้ทำให้ซัพพอร์ตกับอาวุธชิ้นนั้นครับ :(
-</Warning>
-
-<img
-  src="/images/Screenshot-2026-10-10-074158.png"
-  alt="Screenshot 2026 10 10 074158"
-  title="Screenshot 2026 10 10 074158"
-  style={{ width:"76%" }}
-/>
-
----
+    ![ปิดการแสดงภาพ 3D](/images/Screenshot-2026-10-09-221706.png)
+  </Accordion>
+</AccordionGroup>

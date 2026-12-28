@@ -1,17 +1,51 @@
 ---
-title: "วิธีการแจ้งปัญหา Storm"
-icon:
-  name: "question-circle"
-  style: "regular"
-  library: "fontawesome"
+title: "แจ้งปัญหา Storm ให้แอดมิน"
+sidebarTitle: "แจ้งปัญหา"
+description: "เตรียมภาพหน้าจอกับข้อความสั้น ๆ แล้วส่งพร้อมกันใน Ticket เดียว"
+icon: "headset"
 ---
 
-ก่อนติดต่อแอดมิน ให้ไปที่แท็บ Developer ก่อน และกดไปที่คำว่า Show Console
+<Steps>
+  <Step title="เปิดหน้าที่บอกสาเหตุ">
+    เข้า **Developer** แล้วกด **Show Console**
 
-แจ้งนั้นแคปรูปภาพใน Console มา ตามตัวอย่างในแบบภาพที่ 2 ด้านล่างนี้ และถ้าเป็นไปได้ รบกวนแคปหน้า Account มาด้วย และถ้าสะดวกแจ้งข้อมูล รบกวนแจ้งมาให้เข้าใจทั้งหมดทีเดียวเลยด้วย รวมถึงตั้งค่าที่คุณเปิดหรือปิดทั้งหมด เพื่อให้แอดมินเข้าใจ ว่าคุณไปทำอะไรมา ถึงได้เป็นปัญหาแบบนั้น 
+    <Accordion title="ดูตำแหน่งปุ่ม Show Console" icon="image">
+      ![ดูตำแหน่งปุ่ม Show Console](/images/developer-1.png)
+    </Accordion>
+  </Step>
+  <Step title="เก็บภาพตอนที่เกิดปัญหา">
+    ถ่ายภาพข้อความใน **Console** และหน้าสถานะ **Account** ถ้าทำได้
 
-หากพร้อมติดต่อแล้วให้ไปที่ห้อง  **#🆘・ติดต่อแอดมิน** แล้วเปิดตั๋ว Ticket หาแอดมินได้เลย
+    <Warning>
+      ก่อนส่งภาพให้แอดมิน ให้ปิดชื่อบัญชี อีเมล คีย์ และข้อมูลส่วนตัวในภาพให้มิด
+    </Warning>
 
-![Developer 1](/images/developer-1.png "Developer 1")
+    <Accordion title="ดูตัวอย่างข้อความใน Console" icon="image">
+      ![ดูตัวอย่างข้อความใน Console](/images/noheart-1.png)
+    </Accordion>
+  </Step>
+  <Step title="เปิด Ticket">
+    เข้า [Discord ของ Xenon Hub](https://discord.gg/xenonhub) ไปที่ห้อง **🆘・ติดต่อแอดมิน** แล้วกดเปิด Ticket แนบภาพพร้อมข้อความด้านล่างได้เลย
+  </Step>
+</Steps>
 
-![Noheart 1](/images/noheart-1.png "Noheart 1")
+## คัดลอกแล้วเติมข้อมูลของคุณ
+
+```text
+โปรแกรมที่ใช้ (Manager หรือ Launcher) ...
+ก่อนเกิดปัญหา ฉันกด ...
+สิ่งที่เกิดขึ้น ...
+ข้อความที่เห็นบนจอ ...
+การตั้งค่าที่เปิดหรือปิดไว้ ...
+ลองแก้ด้วยวิธีนี้แล้ว ...
+```
+
+<Columns cols={2}>
+  <Card title="ปัญหาใน Manager" icon="layer-group" href="/storm-manager">
+    ดูวิธีแก้ตามอาการ
+  </Card>
+
+  <Card title="ปัญหาใน Launcher" icon="rocket" href="/solutions">
+    ค้นหาข้อความที่ขึ้นบนจอ
+  </Card>
+</Columns>

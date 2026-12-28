@@ -1,79 +1,70 @@
 ---
-title: "Storm Issues"
-icon: "book-bookmark"
-description: "รวมปัญหาต่างๆ ที่คุณใช้งานโปรแกรมแล้วเจอ"
+title: "แก้ปัญหา Storm Launcher"
+sidebarTitle: "ปัญหาที่พบบ่อย"
+description: "เลือกอาการหรือข้อความที่ตรงกับหน้าจอของคุณ"
+icon: "life-ring"
 ---
 
-### ⬇️ คลิ๊กที่ลูกศร เพื่ออ่านวิธีแก้ปัญหา
+## เปิดเกมไม่ได้
 
-หากไม่เจอปัญหาที่คุณพบ กรุณาติดต่อแอดมินผ่าน Discord ได้เลย
+<AccordionGroup>
+  <Accordion title="Hardware ID limit reached" icon="laptop">
+    คีย์นี้ผูกกับเครื่องครบจำนวนแล้ว ถ้าจะย้ายเครื่อง ให้ใช้คำสั่ง `/reset` ใน [Discord ของ Xenon Hub](https://discord.gg/xenonhub) หากต้องการใช้สองเครื่องพร้อมกัน ต้องมีสิทธิ์เพิ่มอีกเครื่อง
 
-<Accordion title="⚙️  ล็อกอินแล้วขึ้น Hardware ID limit reached">
-  คุณใช้คีย์เกินจำนวนที่คุณซื้อมา หากต้องการเพิ่มอีกเครื่องให้ทำการซื้อคีย์เพิ่มอีก 1 อันแต่ 
+    การรีเซ็ตมีช่วงรอ 3 วัน ถ้าต้องการรีเซ็ตซ้ำก่อนครบกำหนด ค่าบริการตามคู่มือคือ 100 บาทต่อครั้ง ให้เช็กราคากับแอดมินก่อน
 
-  แต่ถ้าไม่อยากเสียตังค์และแค่ย้ายเครื่องเฉยๆ ให้พิมพ์คำสั่ง `/reset` ในดิสคอร์ด Xenon ได้เลย
+    ![ข้อความแจ้งว่าใช้สิทธิ์เครื่องครบแล้ว](/images/Screenshot-2026-10-06-060118.png)
+  </Accordion>
 
-  สำหรับคนที่ต้องการรีเซ็ตทันทีหากติดคูลดาวน์ 3 วันแล้วต้องการ Reset อีกรอบ 
+  <Accordion title="กด Start แล้วค้างที่ Queue" icon="hourglass-half">
+    ถ้าใช้ **Per-Account** ให้เลือก **Game** หรือ **Server** ให้บัญชีที่ค้างก่อน ระบบต้องรู้ว่าจะให้บัญชีนี้เข้าเกมไหน
 
-  - จะถูกคิดค่าบริการ 100 บาท / 1 ครั้ง
+    ![ตำแหน่ง Game และ Server ของแต่ละบัญชี](/images/server,game-1.png)
+  </Accordion>
 
-  ![Screenshot 2026 10 06 060118](/images/Screenshot-2026-10-06-060118.png "Screenshot 2026 10 06 060118")
-</Accordion>
+  <Accordion title="กด Start แล้วเกมปิดเอง" icon="power-off">
+    1. เช็ก **Auto Close** และ **RAM Limit**
+    2. ตรวจเวอร์ชันเกมที่ **Troubleshooting** แล้วดู [วิธีติดตั้ง Roblox ใหม่](/roblox-installation) หากจำเป็น
+    3. ถ้าใช้ส่วนเสริม ให้ตรวจว่าเวอร์ชันที่ใช้รองรับเกมของคุณหรือไม่
+  </Accordion>
 
-<Accordion title="✅  กด Start แล้วอยู่ดีๆมันปิดเองอัตโนมัติ แก้ยังไง?">
-  1. อาจเป็นเพราะว่าคุณยังไม่ได้ใส่ไฟล์ `api.luau` ไปใน AutoExec ของตัวรัน
-  2. ไปที่แท็บ `Troubleshooting` → `Reinstall` ดูอีกรอบเผื่อเวอร์ชั่น Roblox ไม่ตรงกับตัวรัน
-  3. อาจเป็นเพราะ RAM Limit ที่คุณตั้งไว้มันเลยเกมหลุด / อาจเป็นเพราะ Auto Close ของคุณ
-</Accordion>
+  <Accordion title="เปิด 2 จอแล้วหลุดไป 1 จอ" icon="window-restore">
+    เช็กเวอร์ชัน Roblox โดยเฉพาะหลังเกมอัปเดต ถ้าต้องติดตั้งใหม่ให้ตรวจ **Troubleshoot → Reinstall**
 
-<Accordion title="📺 วิธีเปิด 2 แมพ 2 จอทำยังไง?">
-  <iframe src="https://www.youtube.com/embed/u18yaymeSXk" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
+    <iframe src="https://www.youtube.com/embed/bBXvVStXhHs" title="ตรวจปัญหาเมื่อเปิดสองจอ" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
 
-  <Frame>
+  <Accordion title="อยากเปิด 2 เกมคนละหน้าต่าง" icon="circle-play">
+    <iframe src="https://www.youtube.com/embed/u18yaymeSXk" title="อยากเปิด 2 เกมคนละหน้าต่าง" className="w-full aspect-video rounded-xl" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+  </Accordion>
+</AccordionGroup>
 
-  </Frame>
-</Accordion>
+## เกมหลุดหรือเข้าใหม่ไม่ได้
 
-<Accordion title="2️⃣  เปิด 2 จอแล้วหลุด 1 จอแก้ยังไง?">
-  Troubleshoot → Reinstall ใหม่อีกครั้ง หรือดูคลิปด้านล่างนี้
+<AccordionGroup>
+  <Accordion title="หลุดแล้วไม่กลับเข้าเกม" icon="rotate">
+    ดูสถานะใน **Account** ก่อน ถ้าใช้ส่วนเสริม ให้เช็กว่าไฟล์เชื่อมต่อของรุ่นที่ใช้ยังอยู่และทำงานได้
 
-  แต่ปัญหาที่คนส่วนใหญ่เป็นเพราะว่า Roblox มันอัปเดตและมันไม่ได้อัปเดตตามตัวรันที่ใช้งาน มันเลยหลุดนั่นเอง เพราะฉะนั้นไป Reinstall Roblox ใหม่ผ่าน Storm Launcher ได้เลยครับ
+    ![ตัวอย่างไฟล์เชื่อมต่อของ Launcher](/images/Screenshot-2026-06-07-083739.png)
+  </Accordion>
 
-  <iframe src="https://www.youtube.com/embed/bBXvVStXhHs" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
-</Accordion>
+  <Accordion title="Storm Launcher ปิดเอง" icon="memory">
+    ลองเปิดจอเดียวก่อน ถ้าใช้งานได้ ให้ลด **Max Concurrent Accounts** ใน [Queue](/queue-settings) แล้วดู [การตั้งค่า FPS และ RAM](/performance-settings)
+  </Accordion>
 
-<Accordion title="🔃  กด Start แล้วมันค้างอยู่สถานะ Queue">
-  เพราะคุณตั้งค่าให้มันเป็น `Per-Account` เองแล้วไม่ตั้งค่าให้มันเลือก Server หรือ Game มันเลยไม่รู้ว่าจะเข้ายังไง
+  <Accordion title="เน็ตหลุดและขึ้น Error Code 277" icon="wifi">
+    เช็กการเชื่อมต่อก่อน หากเกิดเฉพาะตอนใช้ Launcher ให้สำรอง `config.json` แล้วลองเปลี่ยนเฉพาะค่า `use_presence` จาก `true` เป็น `false`
 
-  ![Server,game 1](/images/server,game-1.png "Server,game 1")
-</Accordion>
+    ```json
+    {
+      "use_presence": false
+    }
+    ```
 
-<Accordion title="🔄️ ทำไมโปรแกรม Storm ถึงไม่รีจอยให้">
-  เป็นเพราะว่า คุณไม่ได้ใส่สคริปต์ \`api.lua\` ลงไปใน AutoExec ของตัวรันนั่นเอง
+    ตัวอย่างนี้แสดงเฉพาะค่าที่แก้ ให้เก็บบรรทัดอื่นในไฟล์ไว้แล้วกด `Ctrl + S`
+  </Accordion>
+</AccordionGroup>
 
-  <Frame>
-    ![Screenshot 2026 06 07 083739](/images/Screenshot-2026-06-07-083739.png)
-  </Frame>
-</Accordion>
-
-<Accordion title="⚡ โปรแกรม Storm ปิดเอง แก้ยังไง?">
-  ห้ามเปิดหลายจอจนคอมสเปคของคุณเกินจะรับไหว ไม่งั้นโปรแกรมมันจะเด้งออก
-
-  หากต้องการให้โปรแกรมเปิดกลับมาอัตโนมมัติ ให้โหลดไฟล์ด้านล่างนี้
-
-  🔗 [**<u>https://m1r.ai/PMRXU.rar</u>**](https://m1r.ai/PMRXU.rar)
-
-  หากตั้ง Setup โปรแกรม Storm ใหม่เรียบร้อยแล้วให้ คลิ๊กขวาทที่ไฟล์ `RazerSynapse.exe` และกด Run as Administrator 
-</Accordion>
-
-<Accordion title="🌐  ใช้โปรแกรม Storm แล้วขึ้นเน็ตหลุด (Error Code: 277)">
-  ให้ทำการเปิดไฟล์ `config.json` ในโฟลเดอร์ของ Storm และหาคำว่า `use_presence` แล้วเปลี่ยนคำด้านล่างจากคำว่า `true` เป็น `false` แทน จากนั้นให้กด Crtl \+ S เพื่อทำการเซฟไฟล์ที่คุณแก้ไป ทีนี้อย่าลืมเอาไฟล์ `api.luau` ที่อยู่ในโฟลเดอร์ Storm เอาไปใส่ใน AutoExec ของตัวรันที่คุณใช้งานด้วย
-
-  ```javascript
-  "use_presence": true,
-  
-  // ตัวอย่างหลังแก้แล้วต้องเป็นแบบนี้
-  
-  "use_presence": false,
-  ```
-</Accordion>
+<Card title="ยังติดอยู่ไหม" icon="headset" horizontal href="/storm-admin">
+  เปิด Ticket พร้อมภาพข้อความที่เจอ
+</Card>
